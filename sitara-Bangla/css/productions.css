@@ -1,0 +1,126 @@
+/* ========== PRODUCTIONS PAGE SPECIFIC STYLES ========== */
+
+/* Hide scrollbar for latest slider */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Filter buttons active state */
+.filter-btn.active {
+  background: #d60000;
+  color: white;
+  border-color: #d60000;
+}
+
+/* Project Grid Cards */
+.proj-card {
+  transition: all 0.4s ease;
+}
+.proj-card:hover {
+  transform: translateY(-8px);
+  border-color: #d60000;
+  box-shadow: 0 20px 35px -12px rgba(214, 0, 0, 0.3);
+}
+.proj-card img {
+  transition: transform 0.6s ease;
+}
+.proj-card:hover img {
+  transform: scale(1.08);
+}
+
+/* Latest Slider Items */
+.slider-item {
+  flex: 0 0 280px;
+  scroll-snap-align: start;
+  transition: all 0.3s;
+}
+@media (min-width: 768px) {
+  .slider-item {
+    flex: 0 0 320px;
+  }
+}
+.slider-prev, .slider-next {
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(4px);
+  transition: 0.3s;
+}
+.slider-prev:hover, .slider-next:hover {
+  background: #d60000;
+}
+
+/* Journey Timeline */
+.journey-timeline .journey-step {
+  flex: 1;
+  margin-bottom: 1.5rem;
+}
+.step-num {
+  width: 60px;
+  height: 60px;
+  background: rgba(214,0,0,0.15);
+  border: 2px solid #d60000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0 auto 0.8rem;
+  transition: all 0.3s;
+}
+.journey-step:hover .step-num {
+  background: #d60000;
+  color: white;
+  transform: scale(1.05);
+}
+.step-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+.line {
+  width: 60px;
+  height: 2px;
+  background: #d60000;
+  opacity: 0.5;
+}
+@media (max-width: 768px) {
+  .journey-timeline {
+    flex-direction: column;
+    align-items: center;
+  }
+  .line {
+    width: 2px;
+    height: 40px;
+    margin: 0.5rem 0;
+  }
+}
+
+/* Modal custom scroll */
+.custom-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #d60000;
+}
+
+/* Award cards */
+.award-card {
+  transition: all 0.4s;
+}
+.award-card:hover {
+  transform: translateY(-5px);
+  border-color: #d60000;
+  box-shadow: 0 10px 30px rgba(214,0,0,0.2);
+}
+
+/* Reveal animations */
+.reveal-fade, .reveal-left, .reveal-right {
+  transition-delay: 0.1s;
+}

@@ -1,0 +1,121 @@
+/* ========== ABOUT PAGE SPECIFIC STYLES ========== */
+
+/* Timeline (Horizontal on desktop, vertical on mobile) */
+.timeline-steps {
+  position: relative;
+  margin: 3rem 0;
+}
+.step-item {
+  text-align: center;
+  flex: 1;
+  margin-bottom: 2rem;
+}
+.step-number {
+  width: 70px;
+  height: 70px;
+  background: rgba(214, 0, 0, 0.15);
+  border: 2px solid #d60000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin: 0 auto 1rem;
+  transition: all 0.3s;
+}
+.step-item:hover .step-number {
+  background: #d60000;
+  color: #fff;
+  transform: scale(1.05);
+}
+.step-label {
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+.step-desc {
+  font-size: 0.8rem;
+  color: #aaa;
+  margin-top: 0.5rem;
+}
+.step-line {
+  width: 60px;
+  height: 2px;
+  background: #d60000;
+  opacity: 0.5;
+}
+
+@media (max-width: 768px) {
+  .timeline-steps {
+    flex-direction: column;
+    align-items: center;
+  }
+  .step-item {
+    margin-bottom: 2rem;
+    width: 100%;
+  }
+}
+
+/* Glass cards for testimonial & vision/mission */
+.glass-card {
+  transition: all 0.4s ease;
+}
+.glass-card:hover {
+  transform: translateY(-5px);
+  border-color: #d60000;
+}
+
+/* Counter number styling */
+.counter {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+}
+
+/* Team card grayscale to color on hover */
+.team-card img {
+  transition: filter 0.6s ease, transform 0.6s ease;
+}
+.team-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Testimonial carousel buttons */
+.testimonial-carousel button {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  width: 40px;
+  height: 40px;
+  transition: 0.3s;
+}
+.testimonial-carousel button:hover {
+  background: #d60000;
+  color: white;
+}
+
+/* Service cards (reuse from global but ensure consistency) */
+.service-card {
+  transition: all 0.4s ease;
+  backdrop-filter: blur(8px);
+  background-color: var(--card-bg);
+  border-color: var(--border-light);
+}
+.service-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--accent);
+  box-shadow: 0 20px 35px -12px rgba(214, 0, 0, 0.25);
+}
+
+/* Additional reveal animations for about page elements */
+.reveal-fade, .reveal-left, .reveal-right {
+  transition-delay: 0.1s;
+}
+
+/* Light mode adjustments for about page */
+body.light-mode .step-number {
+  background: rgba(214, 0, 0, 0.1);
+  border-color: #d60000;
+}
+body.light-mode .step-desc {
+  color: #555;
+}

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Contact সিতারা বাংলা – premium cinematic production house. Start your project, book a consultation, or visit our studio.">
+  <title>সিতারা বাংলা | Contact – Let's Create Extraordinary Cinema</title>
+
+  <!-- Preconnect -->
+  <!-- Google Fonts -->
+  <link href="assets/css/fonts.css" rel="stylesheet">
+
+  <!-- Tailwind + Font Awesome -->
+  <script src="assets/vendor/tailwindcss/tailwind.js"></script>
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+
+  <!-- jQuery -->
+  <script src="assets/vendor/jquery/jquery-3.7.0.min.js"></script>
+
+  <!-- Global + Contact CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+
+  <!-- Preloader -->
+  <div id="preloader" class="fixed inset-0 z-[200] bg-[#0f0f0f] flex items-center justify-center transition-opacity duration-700">
+    <div class="text-center">
+      <div class="cinema-loader mb-6 mx-auto w-16 h-16 border-4 border-[#d60000] border-t-transparent rounded-full animate-spin"></div>
+      <p class="tracking-[0.3em] text-sm font-light">Loading Experience</p>
+    </div>
+  </div>
+
+  <!-- Cursor Glow -->
+  <div id="cursor-glow" class="hidden lg:block fixed w-[400px] h-[400px] rounded-full bg-[#d60000] opacity-10 blur-[100px] pointer-events-none z-[999] transition-transform duration-0 ease-out"></div>
+
+  <!-- Navbar placeholder -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- ========== SECTION 1: CINEMATIC HERO ========== -->
+  <section id="contact-hero" class="relative w-full h-screen overflow-hidden">
+    <video autoplay loop muted playsinline class="absolute top-0 left-0 w-full h-full object-cover z-0">
+      <source src="assets/videos/mixkit-cinematic-shot-of-a-woman-walking-in-the-street-39863-large.mp4" type="video/mp4">
+    </video>
+    <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/85 z-10"></div>
+    <canvas id="particleCanvasContact" class="absolute inset-0 z-20 pointer-events-none"></canvas>
+
+    <div class="relative z-30 flex flex-col justify-center items-center text-center h-full px-6">
+      <div class="animate-fade-up">
+        <h1 class="text-5xl md:text-7xl lg:text-8xl font-['Cormorant_Garamond'] font-bold leading-[1.2]">
+          Let's Create <span class="text-[#d60000]">Something Extraordinary</span>
+        </h1>
+        <p class="text-base md:text-xl tracking-widest mt-6 max-w-2xl mx-auto font-light text-gray-200">We'd love to hear your story and bring your vision to life.</p>
+        <div class="flex flex-wrap gap-6 justify-center mt-12">
+          <a href="#inquiry-form" class="group relative px-8 py-4 bg-[#d60000] hover:bg-[#8b0000] transition-all duration-500 font-semibold tracking-wide text-sm uppercase overflow-hidden shadow-2xl">
+            <span>Start Your Project</span>
+            <span class="absolute inset-0 w-full h-full bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition duration-700"></span>
+          </a>
+          <a href="#booking" class="px-8 py-4 border border-white/40 hover:border-[#d60000] hover:bg-white/5 backdrop-blur-sm transition-all duration-300 uppercase text-sm font-semibold tracking-wide">Schedule A Meeting</a>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-30 animate-bounce">
+      <i class="fas fa-chevron-down text-white/70 text-xl"></i>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 2: GET IN TOUCH (Intro) ========== -->
+  <section class="py-28 px-6 bg-black">
+    <div class="container mx-auto text-center max-w-3xl">
+      <span class="text-[#d60000] text-sm tracking-widest uppercase">Connect With Us</span>
+      <h2 class="text-4xl md:text-5xl font-['Cormorant_Garamond'] font-bold mt-4">We're Here To Bring Your Vision To Life</h2>
+      <div class="w-20 h-[2px] bg-[#d60000] mx-auto my-6"></div>
+      <p class="text-gray-300 text-lg leading-relaxed">Whether you're a filmmaker, brand, artist, or business, we'd love to hear from you. Let's start a conversation and create something unforgettable together.</p>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 3: CONTACT INFORMATION CARDS ========== -->
+  <section class="py-20 px-6 bg-[#0f0f0f]">
+    <div class="container mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="contact-card group p-8 text-center bg-white/5 backdrop-blur rounded-2xl border border-white/10 hover:border-[#d60000] transition-all duration-500">
+        <i class="fas fa-phone-alt text-4xl text-[#d60000] mb-4 group-hover:scale-110 transition"></i>
+        <h3 class="text-xl font-bold">Call Us</h3>
+        <p class="text-gray-400 mt-2">+91 98300 11223<br>+91 98765 43210</p>
+      </div>
+      <div class="contact-card group p-8 text-center bg-white/5 backdrop-blur rounded-2xl border border-white/10 hover:border-[#d60000] transition-all duration-500">
+        <i class="fas fa-envelope text-4xl text-[#d60000] mb-4 group-hover:scale-110 transition"></i>
+        <h3 class="text-xl font-bold">Email Us</h3>
+        <p class="text-gray-400 mt-2">hello@sitarabangla.com<br>production@sitarabangla.com</p>
+      </div>
+      <div class="contact-card group p-8 text-center bg-white/5 backdrop-blur rounded-2xl border border-white/10 hover:border-[#d60000] transition-all duration-500">
+        <i class="fas fa-map-marker-alt text-4xl text-[#d60000] mb-4 group-hover:scale-110 transition"></i>
+        <h3 class="text-xl font-bold">Visit Our Studio</h3>
+        <p class="text-gray-400 mt-2">7A, Film City, Kolkata – 700106<br>West Bengal, India</p>
+      </div>
+      <div class="contact-card group p-8 text-center bg-white/5 backdrop-blur rounded-2xl border border-white/10 hover:border-[#d60000] transition-all duration-500">
+        <i class="fas fa-clock text-4xl text-[#d60000] mb-4 group-hover:scale-110 transition"></i>
+        <h3 class="text-xl font-bold">Working Hours</h3>
+        <p class="text-gray-400 mt-2">Mon-Fri: 10 AM – 7 PM<br>Sat: By Appointment</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 4: PROJECT INQUIRY FORM ========== -->
+  <section id="inquiry-form" class="py-28 px-6 bg-black">
+    <div class="container mx-auto max-w-5xl">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl md:text-5xl font-['Cormorant_Garamond'] font-bold">Tell Us About Your Project</h2>
+        <div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div>
+      </div>
+      <form id="contactForm" class="glass-form p-8 md:p-12 rounded-2xl bg-white/5 backdrop-blur border border-white/10">
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="form-group"><input type="text" id="fullname" required><label for="fullname">Full Name *</label></div>
+          <div class="form-group"><input type="email" id="email" required><label for="email">Email Address *</label></div>
+          <div class="form-group"><input type="tel" id="phone"><label for="phone">Phone Number</label></div>
+          <div class="form-group"><input type="text" id="company"><label for="company">Company Name</label></div>
+          <div class="form-group"><select id="projectType" required><option value="" disabled selected></option><option>Film Production</option><option>OTT Content</option><option>Music Video</option><option>Advertisement</option><option>Documentary</option><option>Photography</option><option>Creative Direction</option><option>Other</option></select><label for="projectType">Project Type *</label></div>
+          <div class="form-group"><select id="budget"><option value="" disabled selected></option><option>Under ₹10 Lakhs</option><option>₹10-25 Lakhs</option><option>₹25-50 Lakhs</option><option>₹50 Lakhs - ₹1 Crore</option><option>₹1 Crore+</option></select><label for="budget">Budget Range</label></div>
+          <div class="form-group"><select id="timeline"><option value="" disabled selected></option><option>ASAP (Within 1 month)</option><option>1-3 months</option><option>3-6 months</option><option>6-12 months</option><option>Flexible</option></select><label for="timeline">Preferred Timeline</label></div>
+          <div class="form-group md:col-span-2"><textarea id="message" rows="5" required></textarea><label for="message">Tell us about your vision *</label></div>
+        </div>
+        <button type="submit" class="mt-8 w-full md:w-auto px-10 py-4 bg-[#d60000] hover:bg-[#8b0000] rounded-lg font-semibold tracking-wide transition-all">Let's Discuss Your Project →</button>
+        <div id="formSuccess" class="hidden mt-4 text-center text-green-500"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 5: WHY WORK WITH US ========== -->
+  <section class="py-28 px-6 bg-[#0f0f0f]">
+    <div class="container mx-auto text-center mb-12"><h2 class="text-5xl font-['Cormorant_Garamond']">Why Work With Us</h2><div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div></div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="why-card p-6 text-center bg-white/5 rounded-2xl backdrop-blur border border-white/10 hover:border-[#d60000] transition"><i class="fas fa-brain text-4xl text-[#d60000] mb-3"></i><h3 class="text-xl font-bold">Creative Excellence</h3><p class="text-gray-400 text-sm">Award-winning storytelling</p></div>
+      <div class="why-card p-6 text-center bg-white/5 rounded-2xl backdrop-blur border border-white/10 hover:border-[#d60000] transition"><i class="fas fa-users text-4xl text-[#d60000] mb-3"></i><h3 class="text-xl font-bold">Experienced Team</h3><p class="text-gray-400 text-sm">Industry veterans</p></div>
+      <div class="why-card p-6 text-center bg-white/5 rounded-2xl backdrop-blur border border-white/10 hover:border-[#d60000] transition"><i class="fas fa-camera text-4xl text-[#d60000] mb-3"></i><h3 class="text-xl font-bold">Cinematic Quality</h3><p class="text-gray-400 text-sm">4K, RED, ARRI, VFX</p></div>
+      <div class="why-card p-6 text-center bg-white/5 rounded-2xl backdrop-blur border border-white/10 hover:border-[#d60000] transition"><i class="fas fa-clock text-4xl text-[#d60000] mb-3"></i><h3 class="text-xl font-bold">Fast Delivery</h3><p class="text-gray-400 text-sm">On‑time, every time</p></div>
+      <div class="why-card p-6 text-center bg-white/5 rounded-2xl backdrop-blur border border-white/10 hover:border-[#d60000] transition"><i class="fas fa-chart-line text-4xl text-[#d60000] mb-3"></i><h3 class="text-xl font-bold">Industry Expertise</h3><p class="text-gray-400 text-sm">OTT, films, commercials</p></div>
+      <div class="why-card p-6 text-center bg-white/5 rounded-2xl backdrop-blur border border-white/10 hover:border-[#d60000] transition"><i class="fas fa-lightbulb text-4xl text-[#d60000] mb-3"></i><h3 class="text-xl font-bold">Innovative Approach</h3><p class="text-gray-400 text-sm">Fresh, bold ideas</p></div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 6: OUR STUDIO LOCATION (Map) ========== -->
+  <section class="py-28 px-6 bg-black">
+    <div class="container mx-auto">
+      <div class="text-center mb-10"><h2 class="text-5xl font-['Cormorant_Garamond']">Visit Our Studio</h2><div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div></div>
+      <div class="map-container rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3684.0!2d88.3428!3d22.5726!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0277b7b8b8b8b%3A0x0!2zMjLCsDM0JzIxLjYiTiA4OMKwMjAnMzQuMCJF!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+      <div class="text-center mt-6"><a href="#" class="inline-flex items-center gap-2 text-[#d60000] border-b border-[#d60000] pb-1 hover:gap-3 transition">Get Directions <i class="fas fa-arrow-right"></i></a></div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 7: BOOK A CONSULTATION ========== -->
+  <section id="booking" class="py-28 px-6 bg-[#0f0f0f]">
+    <div class="container mx-auto text-center mb-12"><h2 class="text-5xl font-['Cormorant_Garamond']">Book A Consultation</h2><div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div></div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="booking-card p-6 text-center bg-white/5 rounded-2xl backdrop-blur border border-white/10 hover:border-[#d60000] transition"><i class="fas fa-video text-4xl text-[#d60000] mb-3"></i><h3 class="text-xl font-bold">Online Meet</h3><p class="text-gray-400 text-sm mt-2">Zoom / Google Meet</p><button class="book-btn mt-4 px-4 py-2 border border-[#d60000] text-[#d60000] rounded-full hover:bg-[#d60000] hover:text-white transition">Schedule</button></div>
+      <div class="booking-card p-6 text-center bg-white/5 rounded-2xl backdrop-blur border border-white/10 hover:border-[#d60000] transition"><i class="fas fa-building text-4xl text-[#d60000] mb-3"></i><h3 class="text-xl font-bold">Studio Visit</h3><p class="text-gray-400 text-sm mt-2">In‑person meeting</p><button class="book-btn mt-4 px-4 py-2 border border-[#d60000] text-[#d60000] rounded-full hover:bg-[#d60000] hover:text-white transition">Schedule</button></div>
+      <div class="booking-card p-6 text-center bg-white/5 rounded-2xl backdrop-blur border border-white/10 hover:border-[#d60000] transition"><i class="fas fa-phone-alt text-4xl text-[#d60000] mb-3"></i><h3 class="text-xl font-bold">Phone Call</h3><p class="text-gray-400 text-sm mt-2">30-min consultation</p><button class="book-btn mt-4 px-4 py-2 border border-[#d60000] text-[#d60000] rounded-full hover:bg-[#d60000] hover:text-white transition">Schedule</button></div>
+      <div class="booking-card p-6 text-center bg-white/5 rounded-2xl backdrop-blur border border-white/10 hover:border-[#d60000] transition"><i class="fas fa-comments text-4xl text-[#d60000] mb-3"></i><h3 class="text-xl font-bold">Creative Brief</h3><p class="text-gray-400 text-sm mt-2">Share your idea first</p><button class="book-btn mt-4 px-4 py-2 border border-[#d60000] text-[#d60000] rounded-full hover:bg-[#d60000] hover:text-white transition">Submit</button></div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 8: FAQ ACCORDION ========== -->
+  <section class="py-28 px-6 bg-black">
+    <div class="container mx-auto max-w-3xl">
+      <div class="text-center mb-12"><h2 class="text-5xl font-['Cormorant_Garamond']">Common Questions</h2><div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div></div>
+      <div class="faq-accordion space-y-4">
+        <div class="faq-item border-b border-white/10"><button class="faq-question w-full text-left py-4 text-lg font-semibold flex justify-between items-center">How can I start a project with Sitara Bangla?<i class="fas fa-chevron-down transition"></i></button><div class="faq-answer hidden px-4 pb-4 text-gray-400">Simply fill out the inquiry form above or call us directly. We'll schedule a free consultation to understand your vision.</div></div>
+        <div class="faq-item border-b border-white/10"><button class="faq-question w-full text-left py-4 text-lg font-semibold flex justify-between items-center">Do you work with brands and businesses?<i class="fas fa-chevron-down transition"></i></button><div class="faq-answer hidden px-4 pb-4 text-gray-400">Absolutely! We've created successful campaigns for national and international brands across various industries.</div></div>
+        <div class="faq-item border-b border-white/10"><button class="faq-question w-full text-left py-4 text-lg font-semibold flex justify-between items-center">Can you create OTT content for streaming platforms?<i class="fas fa-chevron-down transition"></i></button><div class="faq-answer hidden px-4 pb-4 text-gray-400">Yes, we produce web series, OTT originals, and documentaries for platforms like Netflix, Amazon Prime, Hoichoi, and more.</div></div>
+        <div class="faq-item border-b border-white/10"><button class="faq-question w-full text-left py-4 text-lg font-semibold flex justify-between items-center">How long does a typical production take?<i class="fas fa-chevron-down transition"></i></button><div class="faq-answer hidden px-4 pb-4 text-gray-400">Timelines vary: music videos (2-4 weeks), commercials (3-6 weeks), short films (2-3 months), feature films (6-12 months). We provide a custom schedule.</div></div>
+        <div class="faq-item border-b border-white/10"><button class="faq-question w-full text-left py-4 text-lg font-semibold flex justify-between items-center">Can we schedule a meeting before committing?<i class="fas fa-chevron-down transition"></i></button><div class="faq-answer hidden px-4 pb-4 text-gray-400">Of course! We offer free initial consultations via phone, video call, or in-person at our Kolkata studio.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 9: SOCIAL MEDIA SECTION ========== -->
+  <section class="py-28 px-6 bg-[#0f0f0f]">
+    <div class="container mx-auto text-center mb-12"><h2 class="text-5xl font-['Cormorant_Garamond']">Connect With Our Journey</h2><div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div></div>
+    <div class="flex flex-wrap justify-center gap-8">
+      <a href="#" class="social-icon w-24 h-24 rounded-full bg-white/5 backdrop-blur flex flex-col items-center justify-center hover:bg-[#d60000] transition-all duration-500 group"><i class="fab fa-instagram text-3xl group-hover:scale-110 transition"></i><span class="text-xs mt-2">Instagram</span></a>
+      <a href="#" class="social-icon w-24 h-24 rounded-full bg-white/5 backdrop-blur flex flex-col items-center justify-center hover:bg-[#d60000] transition-all duration-500 group"><i class="fab fa-facebook-f text-3xl group-hover:scale-110 transition"></i><span class="text-xs mt-2">Facebook</span></a>
+      <a href="#" class="social-icon w-24 h-24 rounded-full bg-white/5 backdrop-blur flex flex-col items-center justify-center hover:bg-[#d60000] transition-all duration-500 group"><i class="fab fa-youtube text-3xl group-hover:scale-110 transition"></i><span class="text-xs mt-2">YouTube</span></a>
+      <a href="#" class="social-icon w-24 h-24 rounded-full bg-white/5 backdrop-blur flex flex-col items-center justify-center hover:bg-[#d60000] transition-all duration-500 group"><i class="fab fa-linkedin-in text-3xl group-hover:scale-110 transition"></i><span class="text-xs mt-2">LinkedIn</span></a>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 10: FINAL CINEMATIC CTA ========== -->
+  <section class="relative py-32 px-6 overflow-hidden bg-[url('images/banner.webp')] bg-cover bg-fixed">
+    <div class="absolute inset-0 bg-gradient-to-r from-black/80 to-black/60"></div>
+    <div class="relative container mx-auto text-center z-10">
+      <h2 class="text-5xl md:text-7xl font-['Cormorant_Garamond'] font-bold">Every Great Story Begins <span class="text-[#d60000]">With A Conversation</span></h2>
+      <p class="text-xl text-gray-200 max-w-2xl mx-auto mt-5">Let's create unforgettable cinematic experiences together.</p>
+      <div class="flex flex-wrap gap-6 justify-center mt-10">
+        <a href="#inquiry-form" class="px-8 py-4 bg-[#d60000] hover:bg-[#8b0000] transition-all font-semibold tracking-wide uppercase shadow-2xl">Contact Us Today</a>
+        <a href="#booking" class="px-8 py-4 border border-white/40 hover:border-[#d60000] hover:bg-white/5 backdrop-blur-sm transition-all uppercase font-semibold tracking-wide">Start A Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Back to Top & Theme Toggle -->
+  <button id="backToTop" class="fixed bottom-8 right-8 bg-[#d60000] w-12 h-12 rounded-full shadow-2xl hidden justify-center items-center z-40 hover:bg-white hover:text-black transition-all"><i class="fas fa-arrow-up"></i></button>
+  <button id="themeToggle" class="fixed bottom-8 left-8 bg-black/50 backdrop-blur w-10 h-10 rounded-full flex justify-center items-center z-40 border border-white/20 hover:bg-white/20 transition"><i class="fas fa-sun text-yellow-300"></i></button>
+
+  <script>
+    $(function() {
+      $.when(
+        $("#navbar-placeholder").load("navbar.html"),
+        $("#footer-placeholder").load("footer.html")
+      ).done(function() {
+        $('.nav-link[href="contact.html"]').addClass('active');
+        $('.mobile-link[href="contact.html"]').addClass('active');
+        var globalScript = document.createElement('script');
+        globalScript.src = 'js/script.js';
+        globalScript.onload = function() {
+          var contactScript = document.createElement('script');
+          contactScript.src = 'js/contact.js';
+          document.body.appendChild(contactScript);
+        };
+        document.body.appendChild(globalScript);
+      });
+    });
+  </script>
+</body>
+</html>

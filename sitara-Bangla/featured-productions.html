@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>Featured Productions | Swipe + Arrows</title>
+    <!-- Google Fonts + Font Awesome -->
+    <link href="assets/css/fonts.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+    <!-- Tailwind CSS (for base utilities, but overridden by custom CSS) -->
+    <script src="assets/vendor/tailwindcss/tailwind.js"></script>
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/featured-productions.css">
+</head>
+<body class="bg-[#0f0f0f]">
+
+    <section id="productions" class="featured-productions py-16 px-4 bg-[#0f0f0f]">
+        <div class="container mx-auto">
+            <!-- Section Header -->
+            <div class="text-center mb-8 md:mb-12">
+                <span class="text-[#d60000] tracking-[0.2em] text-sm uppercase font-semibold">Latest Epics</span>
+                <h2 class="text-4xl md:text-6xl font-['Cormorant_Garamond'] font-bold mt-2 text-white">Featured Productions</h2>
+                <div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-5"></div>
+            </div>
+
+            <!-- Scrollable Row with Left/Right Arrows & Dots Indicator -->
+            <div class="relative">
+                <!-- Arrows + Container Wrapper -->
+                <div class="relative flex items-center gap-2 md:gap-4">
+                    <!-- Left Arrow -->
+                    <button id="scrollLeftBtn" class="scroll-arrow-btn" aria-label="Scroll Left">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+
+                    <!-- Horizontal Scroll Container (cards) -->
+                    <div id="productionsScrollContainer" class="productions-grid flex overflow-x-auto overflow-y-hidden pb-6 snap-x snap-mandatory scrollbar-hide flex-1 gap-4">
+                        <!-- Card 1 - মহারাণী -->
+                        <div class="production-card flex-shrink-0 w-[280px] sm:w-[300px] md:w-[320px] group relative rounded-xl overflow-hidden shadow-2xl transition-all duration-500 hover:-translate-y-2 snap-start">
+                            <div class="relative h-[420px] md:h-[450px] w-full overflow-hidden">
+                                <img src="images/maharani.webp" class="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt="মহারাণী" loading="lazy">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                            </div>
+                            <div class="absolute bottom-0 left-0 right-0 p-6 z-10">
+                                <h3 class="text-2xl font-bold text-white drop-shadow-lg">মহারাণী</h3>
+                                <p class="text-gray-200 text-sm drop-shadow">Drama / Period</p>
+                                <button class="watch-trailer-btn mt-3 text-[#d60000] flex items-center gap-2 font-semibold transition-all hover:gap-3 hover:text-red-400" data-trailer="https://www.youtube.com/embed/7J_9eCtnMlg?autoplay=1">
+                                    <i class="fas fa-play-circle"></i> Watch Trailer
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Card 2 - অনন্ত আঁধার -->
+                        <div class="production-card flex-shrink-0 w-[280px] sm:w-[300px] md:w-[320px] group relative rounded-xl overflow-hidden shadow-2xl transition-all duration-500 hover:-translate-y-2 snap-start">
+                            <div class="relative h-[420px] md:h-[450px] w-full overflow-hidden">
+                                <img src="images/annantv.webp" class="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt="অনন্ত আঁধার" loading="lazy">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                            </div>
+                            <div class="absolute bottom-0 left-0 right-0 p-6 z-10">
+                                <h3 class="text-2xl font-bold text-white drop-shadow-lg">অনন্ত আঁধার</h3>
+                                <p class="text-gray-200 text-sm drop-shadow">Thriller / Suspense</p>
+                                <button class="watch-trailer-btn mt-3 text-[#d60000] flex items-center gap-2 font-semibold transition-all hover:gap-3 hover:text-red-400" data-trailer="https://www.youtube.com/embed/6v2L2UGZJAM?autoplay=1">
+                                    <i class="fas fa-play-circle"></i> Watch Trailer
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Card 3 - নীল তারা -->
+                        <div class="production-card flex-shrink-0 w-[280px] sm:w-[300px] md:w-[320px] group relative rounded-xl overflow-hidden shadow-2xl transition-all duration-500 hover:-translate-y-2 snap-start">
+                            <div class="relative h-[420px] md:h-[450px] w-full overflow-hidden">
+                                <img src="images/niltara.webp" class="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt="নীল তারা" loading="lazy">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                            </div>
+                            <div class="absolute bottom-0 left-0 right-0 p-6 z-10">
+                                <h3 class="text-2xl font-bold text-white drop-shadow-lg">নীল তারা</h3>
+                                <p class="text-gray-200 text-sm drop-shadow">Romantic / Fantasy</p>
+                                <button class="watch-trailer-btn mt-3 text-[#d60000] flex items-center gap-2 font-semibold transition-all hover:gap-3 hover:text-red-400" data-trailer="https://www.youtube.com/embed/1V_xRb0x9aw?autoplay=1">
+                                    <i class="fas fa-play-circle"></i> Watch Trailer
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Card 4 - রাজমহল -->
+                        <div class="production-card flex-shrink-0 w-[280px] sm:w-[300px] md:w-[320px] group relative rounded-xl overflow-hidden shadow-2xl transition-all duration-500 hover:-translate-y-2 snap-start">
+                            <div class="relative h-[420px] md:h-[450px] w-full overflow-hidden">
+                                <img src="images/niltara.webp" class="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt="রাজমহল" loading="lazy">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                            </div>
+                            <div class="absolute bottom-0 left-0 right-0 p-6 z-10">
+                                <h3 class="text-2xl font-bold text-white drop-shadow-lg">রাজমহল</h3>
+                                <p class="text-gray-200 text-sm drop-shadow">Historical / Epic</p>
+                                <button class="watch-trailer-btn mt-3 text-[#d60000] flex items-center gap-2 font-semibold transition-all hover:gap-3 hover:text-red-400" data-trailer="https://www.youtube.com/embed/7J_9eCtnMlg?autoplay=1">
+                                    <i class="fas fa-play-circle"></i> Watch Trailer
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Card 5 - চিরন্তন -->
+                        <div class="production-card flex-shrink-0 w-[280px] sm:w-[300px] md:w-[320px] group relative rounded-xl overflow-hidden shadow-2xl transition-all duration-500 hover:-translate-y-2 snap-start">
+                            <div class="relative h-[420px] md:h-[450px] w-full overflow-hidden">
+                                <img src="images/niltara.webp" class="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt="চিরন্তন" loading="lazy">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                            </div>
+                            <div class="absolute bottom-0 left-0 right-0 p-6 z-10">
+                                <h3 class="text-2xl font-bold text-white drop-shadow-lg">চিরন্তন</h3>
+                                <p class="text-gray-200 text-sm drop-shadow">Mystery / Drama</p>
+                                <button class="watch-trailer-btn mt-3 text-[#d60000] flex items-center gap-2 font-semibold transition-all hover:gap-3 hover:text-red-400" data-trailer="https://www.youtube.com/embed/1V_xRb0x9aw?autoplay=1">
+                                    <i class="fas fa-play-circle"></i> Watch Trailer
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Card 6 - কালরাত্রি -->
+                        <div class="production-card flex-shrink-0 w-[280px] sm:w-[300px] md:w-[320px] group relative rounded-xl overflow-hidden shadow-2xl transition-all duration-500 hover:-translate-y-2 snap-start">
+                            <div class="relative h-[420px] md:h-[450px] w-full overflow-hidden">
+                                <img src="images/niltara.webp" class="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt="কালরাত্রি" loading="lazy">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                            </div>
+                            <div class="absolute bottom-0 left-0 right-0 p-6 z-10">
+                                <h3 class="text-2xl font-bold text-white drop-shadow-lg">কালরাত্রি</h3>
+                                <p class="text-gray-200 text-sm drop-shadow">Horror / Thriller</p>
+                                <button class="watch-trailer-btn mt-3 text-[#d60000] flex items-center gap-2 font-semibold transition-all hover:gap-3 hover:text-red-400" data-trailer="https://www.youtube.com/embed/6v2L2UGZJAM?autoplay=1">
+                                    <i class="fas fa-play-circle"></i> Watch Trailer
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Card 7 - অগ্নিশিখা -->
+                        <div class="production-card flex-shrink-0 w-[280px] sm:w-[300px] md:w-[320px] group relative rounded-xl overflow-hidden shadow-2xl transition-all duration-500 hover:-translate-y-2 snap-start">
+                            <div class="relative h-[420px] md:h-[450px] w-full overflow-hidden">
+                                <img src="images/niltara.webp" class="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt="অগ্নিশিখা" loading="lazy">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                            </div>
+                            <div class="absolute bottom-0 left-0 right-0 p-6 z-10">
+                                <h3 class="text-2xl font-bold text-white drop-shadow-lg">অগ্নিশিখা</h3>
+                                <p class="text-gray-200 text-sm drop-shadow">Action / Drama</p>
+                                <button class="watch-trailer-btn mt-3 text-[#d60000] flex items-center gap-2 font-semibold transition-all hover:gap-3 hover:text-red-400" data-trailer="https://www.youtube.com/embed/7J_9eCtnMlg?autoplay=1">
+                                    <i class="fas fa-play-circle"></i> Watch Trailer
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Arrow -->
+                    <button id="scrollRightBtn" class="scroll-arrow-btn" aria-label="Scroll Right">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <!-- Scroll Indicator Dots (User-friendly) -->
+                <div id="scrollDots" class="flex justify-center gap-2 mt-6 md:mt-8"></div>
+                
+                <!-- Mobile Swipe Hint (only visible on touch devices) -->
+                <div class="swipe-hint text-center text-gray-400 text-xs mt-2 md:hidden flex items-center justify-center gap-1">
+                    <i class="fas fa-hand-peace"></i> <span>Swipe to explore</span> <i class="fas fa-arrow-right"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trailer Modal (hidden by default) -->
+    <div id="productionVideoModal" class="fixed inset-0 bg-black/95 backdrop-blur-xl z-[999] hidden justify-center items-center transition-all duration-500">
+        <div class="relative w-full max-w-4xl mx-4">
+            <iframe id="productionTrailerIframe" class="w-full aspect-video rounded-2xl shadow-2xl" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+            <button id="closeProductionModal" class="absolute -top-12 right-0 text-white text-3xl hover:text-[#d60000] transition"><i class="fas fa-times-circle"></i></button>
+        </div>
+    </div>
+
+    <!-- jQuery + Custom Script -->
+    <script src="assets/vendor/jquery/jquery-3.7.1.min.js"></script>
+    <script src="js/featured-productions.js"></script>
+</body>
+</html>

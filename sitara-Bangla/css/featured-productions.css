@@ -1,0 +1,163 @@
+/* featured-productions.css – Enhanced User-friendly Version */
+
+.featured-productions .production-card {
+    transition: transform 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1), box-shadow 0.3s;
+    will-change: transform;
+}
+.featured-productions .production-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 35px -12px rgba(214, 0, 0, 0.25);
+}
+.featured-productions .production-card img {
+    transition: transform 0.6s ease-out;
+}
+.featured-productions .production-card:hover img {
+    transform: scale(1.05);
+}
+.featured-productions .production-card .absolute.z-10 {
+    z-index: 20;
+    pointer-events: none;
+}
+.featured-productions .production-card button {
+    pointer-events: auto;
+}
+.featured-productions .production-card .bg-gradient-to-t {
+    background: linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.5) 50%, transparent 100%);
+}
+.featured-productions .watch-trailer-btn {
+    transition: all 0.25s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+.featured-productions .watch-trailer-btn:hover {
+    gap: 0.75rem;
+    color: #ff4444 !important;
+}
+
+/* Arrow Buttons */
+.scroll-arrow-btn {
+    background: rgba(20, 20, 20, 0.85);
+    backdrop-filter: blur(4px);
+    width: 44px;
+    height: 44px;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d60000;
+    font-size: 1.5rem;
+    transition: all 0.2s ease;
+    border: 1px solid rgba(214, 0, 0, 0.4);
+    cursor: pointer;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+.scroll-arrow-btn:hover:not(:disabled) {
+    background: #d60000;
+    color: white;
+    border-color: #d60000;
+    transform: scale(1.05);
+}
+.scroll-arrow-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    background: rgba(30,30,30,0.7);
+    color: #777;
+    border-color: #444;
+}
+.scroll-arrow-btn:focus-visible {
+    outline: 2px solid #d60000;
+    outline-offset: 2px;
+}
+
+/* Scrollbar Hide */
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+.productions-grid {
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Dots Indicator */
+.dot-indicator {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #555;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+.dot-indicator.active {
+    background-color: #d60000;
+    width: 24px;
+    border-radius: 4px;
+}
+.dot-indicator:hover {
+    background-color: #d60000;
+    transform: scale(1.2);
+}
+
+/* Swipe hint */
+.swipe-hint {
+    animation: fadeInUp 0.5s ease;
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .featured-productions .production-card .relative.h-\[450px\] {
+        height: 320px;
+    }
+    .featured-productions .production-card h3 {
+        font-size: 1.25rem;
+    }
+}
+
+/* Mobile - Hide Arrows, Full Width Cards, No Margins */
+@media (max-width: 640px) {
+    .scroll-arrow-btn {
+        display: none;
+    }
+    .featured-productions {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+    .featured-productions .container {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        max-width: 100% !important;
+    }
+    .featured-productions .relative.flex.items-center {
+        gap: 0;
+    }
+    .productions-grid {
+        gap: 0;
+        width: 100%;
+        padding: 0;
+    }
+    .production-card {
+        width: 100vw !important;
+        flex-shrink: 0;
+        scroll-snap-align: start;
+        border-radius: 0;
+    }
+    .featured-productions .production-card .relative.h-\[450px\] {
+        height: 70vh;
+        min-height: 480px;
+    }
+    .featured-productions .production-card .p-6 {
+        padding: 1.2rem;
+    }
+    .featured-productions .production-card h3 {
+        font-size: 1.6rem;
+    }
+}

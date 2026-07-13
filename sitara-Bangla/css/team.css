@@ -1,0 +1,77 @@
+/* ========== TEAM PAGE SPECIFIC STYLES ========== */
+
+/* Progress Bars */
+.expertise-item {
+  margin-bottom: 1.5rem;
+}
+.progress-bar {
+  width: 100%;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.progress-fill {
+  width: 0%;
+  height: 100%;
+  background: #d60000;
+  border-radius: 4px;
+  transition: width 1.2s ease-out;
+}
+.progress-fill.animated {
+  width: var(--target-width);
+}
+
+/* Leadership Cards */
+.leader-card {
+  transition: all 0.5s ease;
+}
+.leader-card:hover {
+  box-shadow: 0 0 30px rgba(214, 0, 0, 0.3);
+  border-color: #d60000;
+}
+
+/* Team Cards (Creative Collective) */
+.team-card {
+  transition: all 0.4s ease;
+}
+.team-card:hover {
+  transform: translateY(-8px);
+  border-color: #d60000;
+}
+
+/* Testimonial Carousel */
+.testimonial-carousel button {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  width: 40px;
+  height: 40px;
+  transition: 0.3s;
+}
+.testimonial-carousel button:hover {
+  background: #d60000;
+  color: white;
+}
+
+/* Counter numbers */
+.counter {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+}
+
+/* Reveal animations for team elements */
+.reveal-fade, .reveal-left, .reveal-right {
+  transition-delay: 0.1s;
+}
+
+/* Light mode overrides */
+body.light-mode .progress-bar {
+  background: rgba(0, 0, 0, 0.1);
+}
+body.light-mode .team-card {
+  background: rgba(0, 0, 0, 0.03);
+  border-color: rgba(0, 0, 0, 0.1);
+}
+body.light-mode .leader-card .absolute {
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+}

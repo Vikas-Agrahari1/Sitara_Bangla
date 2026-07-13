@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="সিতারা বাংলা – a cinematic production studio crafting timeless stories with premium visual storytelling.">
+  <title>সিতারা বাংলা | Cinematic Production Studio</title>
+
+  <!-- Preconnect to Google Fonts & CDNs -->
+  <!-- Google Fonts: Cinematic Elegance -->
+  <link href="assets/css/fonts.css" rel="stylesheet">
+
+  <!-- Tailwind CSS + Font Awesome 6 -->
+  <script src="assets/vendor/tailwindcss/tailwind.js"></script>
+  <!-- <link rel="stylesheet" href="css/tailwind.css"> -->
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+
+  <!-- jQuery -->
+  <script src="assets/vendor/jquery/jquery-3.7.0.min.js"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+
+  <!-- PRELOADER -->
+  <div id="preloader" class="fixed inset-0 z-[200] bg-[#0f0f0f] flex items-center justify-center transition-opacity duration-700">
+    <div class="text-center">
+      <div class="cinema-loader mb-6 mx-auto w-16 h-16 border-4 border-[#d60000] border-t-transparent rounded-full animate-spin"></div>
+      <p class="tracking-[0.3em] text-sm font-light">Loading Experience</p>
+    </div>
+  </div>
+
+  <!-- CUSTOM CURSOR GLOW (desktop only) -->
+  <div id="cursor-glow" class="hidden lg:block fixed w-[400px] h-[400px] rounded-full bg-[#d60000] opacity-10 blur-[100px] pointer-events-none z-[999] transition-transform duration-0 ease-out"></div>
+
+  <!-- ========== NAVBAR PLACEHOLDER (top) ========== -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- ========== MAIN PAGE CONTENT (unchanged – everything between navbar and footer) ========== -->
+
+  <!-- CINEMATIC HERO SECTION -->
+  <section id="home" class="relative w-full h-screen overflow-hidden">
+    <div class="hero-slider absolute inset-0 z-0">
+      <div class="slide active">
+        <img src="images/banner.webp" alt="Cinematic background 1" class="w-full h-full object-cover">
+      </div>
+      <div class="slide">
+        <img src="images/annanth.webp" alt="Cinematic background 2" class="w-full h-full object-cover">
+      </div>
+      <div class="slide">
+        <img src="images/display.webp" alt="Cinematic background 3" class="w-full h-full object-cover">
+      </div>
+      <div class="slide">
+        <img src="images/annanth.webp" alt="Cinematic background 4" class="w-full h-full object-cover">
+      </div>
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/80 z-10"></div>
+    <canvas id="particleCanvas" class="absolute inset-0 z-20 pointer-events-none"></canvas>
+    <div class="relative z-30 flex flex-col justify-center items-center text-center h-full px-6">
+      <div class="animate-fade-up">
+        <h1 class="text-6xl md:text-8xl lg:text-9xl font-['Cormorant_Garamond'] font-bold tracking-tighter leading-[1.1]">
+          <span class="text-white drop-shadow-2xl">Stories That</span><br>
+          <span class="text-[#d60000]">Live Forever</span>
+        </h1>
+        <p class="text-base md:text-xl tracking-widest mt-6 max-w-2xl mx-auto font-light text-gray-200">Creating Cinematic Experiences Beyond Imagination</p>
+        <div class="flex flex-wrap gap-6 justify-center mt-12">
+          <a href="#productions" class="group relative px-8 py-4 bg-[#d60000] hover:bg-[#8b0000] transition-all duration-500 font-semibold tracking-wide text-sm uppercase overflow-hidden shadow-2xl">
+            <span>Explore Our Work</span>
+            <span class="absolute inset-0 w-full h-full bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition duration-700"></span>
+          </a>
+          <a href="#" class="px-8 py-4 border border-white/40 hover:border-[#d60000] hover:bg-white/5 backdrop-blur-sm transition-all duration-300 uppercase text-sm font-semibold tracking-wide">Watch Showreel</a>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-30 animate-bounce">
+      <i class="fas fa-chevron-down text-white/70 text-xl"></i>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTIONS SECTION -->
+  <div id="featured-productions-placeholder"></div>
+
+  <!-- ABOUT STUDIO -->
+  <section id="about" class="py-28 px-6 bg-gradient-to-br from-[#0a0a0a] to-[#1a1a1a]">
+    <div class="container mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div class="reveal-left overflow-hidden rounded-2xl shadow-2xl">
+        <img src="images/logo.svg" class="w-full h-full object-cover transform hover:scale-105 transition duration-700" alt="সিতারা বাংলা studio logo" loading="lazy">
+      </div>
+      <div class="reveal-right space-y-6">
+        <span class="text-[#d60000] text-sm tracking-widest uppercase">Legacy of vision</span>
+        <h2 class="text-4xl md:text-5xl font-['Cormorant_Garamond'] font-bold">Where Bengal meets <br> cinematic poetry</h2>
+        <div class="w-16 h-0.5 bg-[#d60000]"></div>
+        <p class="text-gray-300 leading-relaxed">সিতারা বাংলা isn't just a studio — it's a movement of visual renaissance. Rooted in deep Bengali heritage and global cinematic grammar, we craft stories that resonate across generations. From OTT epics to award-winning ad films, we push boundaries with fearless artistry.</p>
+        <p class="text-gray-400">Our atelier of directors, DOPs, and storytellers shape raw emotions into timeless frames.</p>
+        <a href="#" class="inline-flex items-center gap-2 text-white border-b border-[#d60000] pb-1 hover:text-[#d60000] transition">Discover our journey <i class="fas fa-arrow-right text-sm"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="py-28 px-6 bg-black">
+    <div class="container mx-auto">
+      <div class="text-center mb-16 reveal-fade">
+        <span class="text-[#d60000] tracking-widest text-sm">Core expertise</span>
+        <h2 class="text-4xl md:text-6xl font-['Cormorant_Garamond'] font-bold">Creative Services</h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="service-card backdrop-blur-md bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-all duration-500 hover:shadow-[0_0_30px_rgba(214,0,0,0.2)] group">
+          <i class="fas fa-film text-5xl text-[#d60000] mb-5 group-hover:scale-110 transition" aria-hidden="true"></i>
+          <h3 class="text-2xl font-bold">Film Production</h3>
+          <p class="text-gray-400 mt-2">Feature films, OTT originals, high-end fiction.</p>
+        </div>
+        <div class="service-card backdrop-blur-md bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-all duration-500 hover:shadow-[0_0_30px_rgba(214,0,0,0.2)] group">
+          <i class="fas fa-music text-5xl text-[#d60000] mb-5 group-hover:scale-110 transition" aria-hidden="true"></i>
+          <h3 class="text-2xl font-bold">Music Videos</h3>
+          <p class="text-gray-400">Visual albums & narrative music cinema.</p>
+        </div>
+        <div class="service-card backdrop-blur-md bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-all duration-500 hover:shadow-[0_0_30px_rgba(214,0,0,0.2)] group">
+          <i class="fas fa-video text-5xl text-[#d60000] mb-5 group-hover:scale-110 transition" aria-hidden="true"></i>
+          <h3 class="text-2xl font-bold">Ad Films</h3>
+          <p class="text-gray-400">Luxury commercials & brand storytelling.</p>
+        </div>
+        <div class="service-card backdrop-blur-md bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-all duration-500 hover:shadow-[0_0_30px_rgba(214,0,0,0.2)] group">
+          <i class="fas fa-tv text-5xl text-[#d60000] mb-5 group-hover:scale-110 transition" aria-hidden="true"></i>
+          <h3 class="text-2xl font-bold">OTT Content</h3>
+          <p class="text-gray-400">Web series & exclusive streaming content.</p>
+        </div>
+        <div class="service-card backdrop-blur-md bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-all duration-500 hover:shadow-[0_0_30px_rgba(214,0,0,0.2)] group">
+          <i class="fas fa-camera-retro text-5xl text-[#d60000] mb-5 group-hover:scale-110 transition" aria-hidden="true"></i>
+          <h3 class="text-2xl font-bold">Photography</h3>
+          <p class="text-gray-400">Campaigns, celebrity & fine art.</p>
+        </div>
+        <div class="service-card backdrop-blur-md bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-all duration-500 hover:shadow-[0_0_30px_rgba(214,0,0,0.2)] group">
+          <i class="fas fa-pen-fancy text-5xl text-[#d60000] mb-5 group-hover:scale-110 transition" aria-hidden="true"></i>
+          <h3 class="text-2xl font-bold">Creative Direction</h3>
+          <p class="text-gray-400">Script to screen visionary control.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO SHOWCASE MODAL -->
+  <section id="video-showcase" class="py-28 px-6 bg-[#0f0f0f]">
+    <div class="container mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-['Cormorant_Garamond']">Cinematic Reel Gallery</h2>
+        <div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="video-card group cursor-pointer" data-video="https://www.youtube.com/embed/7J_9eCtnMlg?autoplay=1">
+          <div class="relative overflow-hidden rounded-xl">
+            <img src="images/mayabristi.webp" class="w-full h-72 object-cover transition duration-700 group-hover:scale-110" alt="মায়া বৃষ্টি preview" loading="lazy">
+            <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+              <i class="fas fa-play-circle text-6xl text-white/90 group-hover:text-[#d60000] transition" aria-hidden="true"></i>
+            </div>
+          </div>
+          <p class="mt-3 text-center tracking-wide">Glimpses of "মায়া বৃষ্টি"</p>
+        </div>
+        <div class="video-card group cursor-pointer" data-video="https://www.youtube.com/embed/6v2L2UGZJAM?autoplay=1">
+          <div class="relative overflow-hidden rounded-xl">
+            <img src="images/anubhut.webp" class="w-full h-72 object-cover transition duration-700 group-hover:scale-110" alt="অনুভব preview" loading="lazy">
+            <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+              <i class="fas fa-play-circle text-6xl text-white/90 group-hover:text-[#d60000] transition" aria-hidden="true"></i>
+            </div>
+          </div>
+          <p class="mt-3 text-center">"অনুভব" Official Trailer</p>
+        </div>
+        <div class="video-card group cursor-pointer" data-video="https://www.youtube.com/embed/1V_xRb0x9aw?autoplay=1">
+          <div class="relative overflow-hidden rounded-xl">
+            <img src="images/display.webp" class="w-full h-72 object-cover transition duration-700 group-hover:scale-110" alt="Behind the scenes" loading="lazy">
+            <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+              <i class="fas fa-play-circle text-6xl text-white/90 group-hover:text-[#d60000] transition" aria-hidden="true"></i>
+            </div>
+          </div>
+          <p class="mt-3 text-center">Behind The Magic: Set Diaries</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO MODAL -->
+  <div id="videoModal" class="fixed inset-0 bg-black/90 backdrop-blur-lg z-[150] hidden justify-center items-center transition-all duration-500">
+    <div class="relative w-full max-w-4xl mx-4">
+      <iframe id="modalIframe" class="w-full aspect-video" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen title="Video Player"></iframe>
+      <button id="closeModal" class="absolute -top-12 right-0 text-white text-3xl" aria-label="Close video modal">
+        <i class="fas fa-times-circle"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- BEHIND THE SCENES GALLERY -->
+  <section id="gallery" class="py-28 px-6 bg-black">
+    <div class="container mx-auto text-center mb-12">
+      <h2 class="text-5xl font-['Cormorant_Garamond']">Behind The Frames</h2>
+      <p class="text-gray-400 mt-2">Unseen moments & cinematic craft</p>
+    </div>
+    <div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6 max-w-7xl mx-auto">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700" src="images/niltara.webp" alt="Behind the scenes still" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700" src="images/annanth.webp" alt="Behind the scenes still" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700" src="images/annantv.webp" alt="Behind the scenes still" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700" src="images/mayabristi.webp" alt="Behind the scenes still" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700" src="images/maharani.webp" alt="Behind the scenes still" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700" src="images/display.webp" alt="Behind the scenes still" loading="lazy">
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SLIDER -->
+  <section class="py-28 px-6 bg-gradient-to-b from-[#0f0f0f] to-[#050505]">
+    <div class="container mx-auto text-center">
+      <h2 class="text-4xl md:text-5xl font-['Cormorant_Garamond']">Voices of Excellence</h2>
+      <div class="w-16 h-[1px] bg-[#d60000] mx-auto my-4"></div>
+    </div>
+    <div class="relative max-w-4xl mx-auto mt-12 overflow-hidden">
+      <div id="testimonialSlider" class="flex transition-transform duration-700 ease-out">
+        <div class="w-full flex-shrink-0 text-center px-6">
+          <p class="text-2xl italic font-light">"সিতারা বাংলা redefined our OTL series. The sheer visual poetry is unmatched."</p>
+          <h4 class="text-[#d60000] mt-6 text-lg">— Rajat Sen, OTT Executive</h4>
+        </div>
+        <div class="w-full flex-shrink-0 text-center px-6">
+          <p class="text-2xl italic font-light">"Every frame feels like art. A true powerhouse of storytelling."</p>
+          <h4 class="text-[#d60000] mt-6 text-lg">— Ananya Mukherjee, Film Critic</h4>
+        </div>
+        <div class="w-full flex-shrink-0 text-center px-6">
+          <p class="text-2xl italic font-light">"Collaboration with them elevated our brand narrative to global standards."</p>
+          <h4 class="text-[#d60000] mt-6 text-lg">— Vikram Aditya, Producer</h4>
+        </div>
+      </div>
+      <div class="flex justify-center gap-4 mt-8">
+        <button id="prevSlide" class="text-2xl hover:text-[#d60000]" aria-label="Previous testimonial"><i class="fas fa-chevron-left"></i></button>
+        <button id="nextSlide" class="text-2xl hover:text-[#d60000]" aria-label="Next testimonial"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT CTA -->
+  <section id="contact" class="relative py-32 px-6 overflow-hidden bg-[url('/images/banner.webp')] bg-cover bg-fixed">
+    <div class="absolute inset-0 bg-gradient-to-r from-black/80 to-black/60"></div>
+    <div class="relative container mx-auto text-center z-10">
+      <h2 class="text-5xl md:text-7xl font-['Cormorant_Garamond'] font-bold">Lights. Camera. <span class="text-[#d60000]">Elevate.</span></h2>
+      <p class="text-xl text-gray-200 max-w-2xl mx-auto mt-5">Let’s create your next magnum opus. From concept to final cut, we bring cinematic magic.</p>
+      <a href="#" class="inline-block mt-10 px-10 py-4 bg-[#d60000] hover:bg-[#8b0000] text-lg font-semibold tracking-wide uppercase transition-all shadow-2xl shadow-red-900/30">Start Your Vision →</a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER PLACEHOLDER (bottom) ========== -->
+  <div id="footer-placeholder"></div>
+
+  <!-- BACK TO TOP & THEME TOGGLE (unchanged) -->
+  <button id="backToTop" class="fixed bottom-8 right-8 bg-[#d60000] w-12 h-12 rounded-full shadow-2xl hidden justify-center items-center z-40 hover:bg-white hover:text-black transition-all" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  <!-- <button id="themeToggle" class="fixed bottom-8 left-8 bg-black/50 backdrop-blur w-10 h-10 rounded-full flex justify-center items-center z-40 border border-white/20 hover:bg-white/20 transition" aria-label="Toggle dark/light mode">
+    <i class="fas fa-sun text-yellow-300"></i>
+  </button> -->
+
+  <!-- Script: Load navbar and footer components, then load main script.js -->
+  <script>
+    $.when(
+      $("#navbar-placeholder").load("navbar.html"),
+      $("#footer-placeholder").load("footer.html")
+    ).done(function() {
+      // Mark the "Home" link as active on index.html
+      $('.nav-link[data-page="home"]').addClass('active');
+      // Also for mobile menu
+      $('.mobile-link[href="index.html"]').addClass('active');
+
+      var script = document.createElement('script');
+      script.src = 'js/script.js';
+      document.body.appendChild(script);
+    });
+
+    $(document).ready(function() {
+      $("#featured-productions-placeholder").load("featured-productions.html", function() {
+        // Load CSS and JS dynamically
+        $('<link>').attr({
+          rel: 'stylesheet',
+          type: 'text/css',
+          href: 'featured-productions.css'
+        }).appendTo('head');
+        
+        $.getScript("featured-productions.js");
+      });
+    });
+
+  </script>
+</body>
+</html>

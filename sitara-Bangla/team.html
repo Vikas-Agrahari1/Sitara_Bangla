@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Meet the visionary team behind সিতারা বাংলা – a cinematic production house crafting timeless stories.">
+  <title>সিতারা বাংলা | Our Team – The Visionaries Behind The Stories</title>
+
+  <!-- Preconnect to Google Fonts & CDNs -->
+  <!-- Google Fonts: Cinematic Elegance -->
+  <link href="assets/css/fonts.css" rel="stylesheet">
+
+  <!-- Tailwind CSS + Font Awesome 6 -->
+  <script src="assets/vendor/tailwindcss/tailwind.js"></script>
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+
+  <!-- jQuery -->
+  <script src="assets/vendor/jquery/jquery-3.7.0.min.js"></script>
+
+  <!-- Global CSS + Team specific CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/team.css">
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+
+  <!-- PRELOADER (same as homepage) -->
+  <div id="preloader" class="fixed inset-0 z-[200] bg-[#0f0f0f] flex items-center justify-center transition-opacity duration-700">
+    <div class="text-center">
+      <div class="cinema-loader mb-6 mx-auto w-16 h-16 border-4 border-[#d60000] border-t-transparent rounded-full animate-spin"></div>
+      <p class="tracking-[0.3em] text-sm font-light">Loading Experience</p>
+    </div>
+  </div>
+
+  <!-- CUSTOM CURSOR GLOW (desktop only) -->
+  <div id="cursor-glow" class="hidden lg:block fixed w-[400px] h-[400px] rounded-full bg-[#d60000] opacity-10 blur-[100px] pointer-events-none z-[999] transition-transform duration-0 ease-out"></div>
+
+  <!-- Navbar placeholder -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- ========== SECTION 1: CINEMATIC HERO ========== -->
+  <section id="team-hero" class="relative w-full h-screen overflow-hidden">
+    <video autoplay loop muted playsinline class="absolute top-0 left-0 w-full h-full object-cover z-0">
+      <source src="assets/videos/mixkit-filming-a-scene-with-a-professional-camera-39870-large.mp4" type="video/mp4">
+    </video>
+    <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80 z-10"></div>
+    <canvas id="particleCanvasTeam" class="absolute inset-0 z-20 pointer-events-none"></canvas>
+
+    <div class="relative z-30 flex flex-col justify-center items-center text-center h-full px-6">
+      <div class="animate-fade-up">
+        <h1 class="text-5xl md:text-7xl lg:text-8xl font-['Cormorant_Garamond'] font-bold leading-[1.2]">
+          The Visionaries <br>
+          <span class="text-[#d60000]">Behind The Stories</span>
+        </h1>
+        <p class="text-base md:text-xl tracking-widest mt-6 max-w-2xl mx-auto font-light text-gray-200">Meet the artists, creators and dreamers shaping unforgettable cinematic experiences.</p>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-30 animate-bounce">
+      <i class="fas fa-chevron-down text-white/70 text-xl"></i>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 2: OUR CREATIVE FAMILY (Split Layout) ========== -->
+  <section class="py-28 px-6 bg-[#0f0f0f]">
+    <div class="container mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div class="reveal-left overflow-hidden rounded-2xl shadow-2xl">
+        <img src="images/team.webp" alt="Creative team collaboration" class="w-full h-full object-cover transform hover:scale-105 transition duration-700" loading="lazy">
+      </div>
+      <div class="reveal-right space-y-6">
+        <span class="text-[#d60000] text-sm tracking-widest uppercase">Our Creative Family</span>
+        <h2 class="text-4xl md:text-5xl font-['Cormorant_Garamond'] font-bold">Collaboration That <br> Creates Magic</h2>
+        <div class="w-16 h-0.5 bg-[#d60000]"></div>
+        <p class="text-gray-300 leading-relaxed">Every frame you see is the result of passionate collaboration – writers, directors, cinematographers, producers, and artists weaving their unique perspectives into a single, powerful vision. At সিতারা বাংলা, we believe the best stories emerge when creative minds come together, challenge each other, and push beyond boundaries.</p>
+        <p class="text-gray-400">Our team is a blend of experience and fresh energy, rooted in Bengali storytelling traditions yet fearless in embracing global cinematic languages.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 3: FOUNDERS & LEADERSHIP ========== -->
+  <section class="py-28 px-6 bg-black">
+    <div class="container mx-auto">
+      <div class="text-center mb-16 reveal-fade">
+        <h2 class="text-4xl md:text-6xl font-['Cormorant_Garamond'] font-bold">The Guiding Force</h2>
+        <div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-5"></div>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Founder Card -->
+        <div class="leader-card group relative overflow-hidden rounded-2xl bg-gradient-to-b from-black/60 to-black/90">
+          <img src="assets/images/team/men_32.jpg" class="w-full h-[500px] object-cover grayscale group-hover:grayscale-0 transition duration-700 scale-105 group-hover:scale-110" alt="Founder">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+            <h3 class="text-3xl font-bold">Arindam Sen</h3>
+            <p class="text-[#d60000] text-lg">Founder & Director</p>
+            <p class="text-gray-300 italic mt-2 text-sm">"Cinema is not what I do, it's who I am."</p>
+            <div class="flex gap-4 mt-4 opacity-0 group-hover:opacity-100 transition">
+              <i class="fab fa-instagram text-xl hover:text-[#d60000] cursor-pointer"></i>
+              <i class="fab fa-linkedin-in text-xl hover:text-[#d60000] cursor-pointer"></i>
+              <i class="fab fa-twitter text-xl hover:text-[#d60000] cursor-pointer"></i>
+            </div>
+          </div>
+        </div>
+        <!-- Managing Director -->
+        <div class="leader-card group relative overflow-hidden rounded-2xl bg-gradient-to-b from-black/60 to-black/90">
+          <img src="assets/images/team/women_68.jpg" class="w-full h-[500px] object-cover grayscale group-hover:grayscale-0 transition duration-700 scale-105 group-hover:scale-110" alt="Managing Director">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+            <h3 class="text-3xl font-bold">Sohini Roy</h3>
+            <p class="text-[#d60000] text-lg">Managing Director</p>
+            <p class="text-gray-300 italic mt-2 text-sm">"Stories have the power to heal, inspire and unite."</p>
+            <div class="flex gap-4 mt-4 opacity-0 group-hover:opacity-100 transition">
+              <i class="fab fa-instagram text-xl hover:text-[#d60000] cursor-pointer"></i>
+              <i class="fab fa-linkedin-in text-xl hover:text-[#d60000] cursor-pointer"></i>
+            </div>
+          </div>
+        </div>
+        <!-- Creative Director -->
+        <div class="leader-card group relative overflow-hidden rounded-2xl bg-gradient-to-b from-black/60 to-black/90">
+          <img src="images/team.webp" class="w-full h-[500px] object-cover grayscale group-hover:grayscale-0 transition duration-700 scale-105 group-hover:scale-110" alt="Creative Director">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-2 group-hover:translate-y-0 transition duration-500">
+            <h3 class="text-3xl font-bold">Ritwik Basu</h3>
+            <p class="text-[#d60000] text-lg">Creative Director</p>
+            <p class="text-gray-300 italic mt-2 text-sm">"Every frame is a painting. Every story, a new world."</p>
+            <div class="flex gap-4 mt-4 opacity-0 group-hover:opacity-100 transition">
+              <i class="fab fa-instagram text-xl hover:text-[#d60000] cursor-pointer"></i>
+              <i class="fab fa-linkedin-in text-xl hover:text-[#d60000] cursor-pointer"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 4: CREATIVE TEAM (Grid) ========== -->
+  <section class="py-28 px-6 bg-gradient-to-b from-[#0f0f0f] to-black">
+    <div class="container mx-auto">
+      <div class="text-center mb-16 reveal-fade">
+        <h2 class="text-4xl md:text-6xl font-['Cormorant_Garamond'] font-bold">The Creative Collective</h2>
+        <div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-5"></div>
+        <p class="text-gray-400 mt-4 max-w-2xl mx-auto">Meet the artists who bring stories to life – from script to screen.</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Card 1: Director -->
+        <div class="team-card group bg-white/5 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-[#d60000] transition-all duration-500">
+          <div class="h-80 overflow-hidden"><img src="assets/images/team/men_45.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Director"></div>
+          <div class="p-6"><h3 class="text-2xl font-bold">Debashish Chatterjee</h3><p class="text-[#d60000] mb-2">Director</p><p class="text-gray-400 text-sm">Crafts visual poetry with a distinct Bengali soul.</p><div class="flex gap-3 mt-4"><i class="fab fa-instagram hover:text-[#d60000]"></i><i class="fab fa-linkedin-in hover:text-[#d60000]"></i></div></div>
+        </div>
+        <!-- Card 2: Producer -->
+        <div class="team-card group bg-white/5 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-[#d60000] transition-all duration-500">
+          <div class="h-80 overflow-hidden"><img src="assets/images/team/women_90.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Producer"></div>
+          <div class="p-6"><h3 class="text-2xl font-bold">Moumita Ghosh</h3><p class="text-[#d60000] mb-2">Senior Producer</p><p class="text-gray-400 text-sm">Turns creative visions into production realities.</p><div class="flex gap-3 mt-4"><i class="fab fa-instagram hover:text-[#d60000]"></i><i class="fab fa-linkedin-in hover:text-[#d60000]"></i></div></div>
+        </div>
+        <!-- Card 3: Writer -->
+        <div class="team-card group bg-white/5 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-[#d60000] transition-all duration-500">
+          <div class="h-80 overflow-hidden"><img src="assets/images/team/men_22.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Writer"></div>
+          <div class="p-6"><h3 class="text-2xl font-bold">Sayan Mukherjee</h3><p class="text-[#d60000] mb-2">Head Writer</p><p class="text-gray-400 text-sm">Weaves emotions into powerful narratives.</p><div class="flex gap-3 mt-4"><i class="fab fa-instagram hover:text-[#d60000]"></i><i class="fab fa-linkedin-in hover:text-[#d60000]"></i></div></div>
+        </div>
+        <!-- Card 4: Cinematographer -->
+        <div class="team-card group bg-white/5 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-[#d60000] transition-all duration-500">
+          <div class="h-80 overflow-hidden"><img src="assets/images/team/men_55.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Cinematographer"></div>
+          <div class="p-6"><h3 class="text-2xl font-bold">Prosenjit Das</h3><p class="text-[#d60000] mb-2">DOP</p><p class="text-gray-400 text-sm">Captures light and shadow like a painter.</p><div class="flex gap-3 mt-4"><i class="fab fa-instagram hover:text-[#d60000]"></i><i class="fab fa-linkedin-in hover:text-[#d60000]"></i></div></div>
+        </div>
+        <!-- Card 5: Editor -->
+        <div class="team-card group bg-white/5 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-[#d60000] transition-all duration-500">
+          <div class="h-80 overflow-hidden"><img src="assets/images/team/women_44.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Editor"></div>
+          <div class="p-6"><h3 class="text-2xl font-bold">Rupa Banerjee</h3><p class="text-[#d60000] mb-2">Film Editor</p><p class="text-gray-400 text-sm">Sculpts rhythm and emotion in post.</p><div class="flex gap-3 mt-4"><i class="fab fa-instagram hover:text-[#d60000]"></i><i class="fab fa-linkedin-in hover:text-[#d60000]"></i></div></div>
+        </div>
+        <!-- Card 6: Photographer -->
+        <div class="team-card group bg-white/5 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-[#d60000] transition-all duration-500">
+          <div class="h-80 overflow-hidden"><img src="assets/images/team/men_33.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700" alt="Photographer"></div>
+          <div class="p-6"><h3 class="text-2xl font-bold">Arka Dutta</h3><p class="text-[#d60000] mb-2">Chief Photographer</p><p class="text-gray-400 text-sm">Freezes moments that tell stories.</p><div class="flex gap-3 mt-4"><i class="fab fa-instagram hover:text-[#d60000]"></i><i class="fab fa-linkedin-in hover:text-[#d60000]"></i></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 5: OUR EXPERTISE (Animated Bars) ========== -->
+  <section class="py-28 px-6 bg-black">
+    <div class="container mx-auto">
+      <div class="text-center mb-16 reveal-fade">
+        <h2 class="text-4xl md:text-6xl font-['Cormorant_Garamond'] font-bold">Areas of Mastery</h2>
+        <div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-5"></div>
+      </div>
+      <div class="max-w-3xl mx-auto space-y-8">
+        <div class="expertise-item"><div class="flex justify-between mb-2"><span class="font-semibold">Film Production</span><span class="text-[#d60000]">95%</span></div><div class="progress-bar"><div class="progress-fill" data-width="95"></div></div></div>
+        <div class="expertise-item"><div class="flex justify-between mb-2"><span class="font-semibold">Creative Storytelling</span><span class="text-[#d60000]">98%</span></div><div class="progress-bar"><div class="progress-fill" data-width="98"></div></div></div>
+        <div class="expertise-item"><div class="flex justify-between mb-2"><span class="font-semibold">Visual Direction</span><span class="text-[#d60000]">92%</span></div><div class="progress-bar"><div class="progress-fill" data-width="92"></div></div></div>
+        <div class="expertise-item"><div class="flex justify-between mb-2"><span class="font-semibold">Post Production</span><span class="text-[#d60000]">90%</span></div><div class="progress-bar"><div class="progress-fill" data-width="90"></div></div></div>
+        <div class="expertise-item"><div class="flex justify-between mb-2"><span class="font-semibold">Cinematography</span><span class="text-[#d60000]">94%</span></div><div class="progress-bar"><div class="progress-fill" data-width="94"></div></div></div>
+        <div class="expertise-item"><div class="flex justify-between mb-2"><span class="font-semibold">Music Videos</span><span class="text-[#d60000]">88%</span></div><div class="progress-bar"><div class="progress-fill" data-width="88"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 6: BEHIND THE CAMERA (Masonry Gallery) ========== -->
+  <section class="py-28 px-6 bg-[#0f0f0f]">
+    <div class="container mx-auto text-center mb-12">
+      <h2 class="text-5xl font-['Cormorant_Garamond']">Behind The Camera</h2>
+      <div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div>
+      <p class="text-gray-400 mt-2">Glimpses of our creative process</p>
+    </div>
+    <div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6 max-w-7xl mx-auto">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700" src="images/bc1.webp" alt="BTS" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700" src="images/display.webp" alt="BTS" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700" src="images/bc2.webp" alt="BTS" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700" src="images/annanth.webp" alt="BTS" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700" src="images/mayabristi.webp" alt="BTS" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700" src="images/annanth.webp" alt="BTS" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700" src="images/bc3.webp" alt="BTS" loading="lazy">
+    </div>
+  </section>
+
+  <!-- ========== SECTION 7: OUR CULTURE (Editorial) ========== -->
+  <section class="py-28 px-6 bg-black">
+    <div class="container mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div class="reveal-left space-y-6">
+        <i class="fas fa-quote-left text-6xl text-[#d60000]/30"></i>
+        <h2 class="text-4xl md:text-5xl font-['Cormorant_Garamond'] font-bold">A Culture of <br> Creative Fearlessness</h2>
+        <div class="w-16 h-0.5 bg-[#d60000]"></div>
+        <p class="text-gray-300 leading-relaxed">At সিতারা বাংলা, we don't just make films – we nurture dreams. Our culture thrives on collaboration, where every voice matters and every idea is explored. We believe that artistic freedom leads to authentic storytelling. From all‑night script discussions to celebrating small victories, our team is a family bound by passion.</p>
+        <p class="text-gray-400">Innovation is in our DNA. We constantly push the boundaries of technology and narrative, yet stay deeply connected to our Bengali roots.</p>
+      </div>
+      <div class="reveal-right overflow-hidden rounded-2xl shadow-2xl">
+        <img src="images/display.webp" alt="Studio culture" class="w-full h-full object-cover transform hover:scale-105 transition duration-700" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 8: TEAM ACHIEVEMENTS (Animated Counters) ========== -->
+  <section class="py-28 px-6 bg-gradient-to-br from-[#0a0a0a] to-[#1a1a1a]">
+    <div class="container mx-auto">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+        <div class="counter-box"><i class="fas fa-film text-4xl text-[#d60000] mb-4"></i><h3 class="text-5xl font-bold counter" data-target="50">0</h3><p class="text-gray-400 mt-2">Productions</p></div>
+        <div class="counter-box"><i class="fas fa-trophy text-4xl text-[#d60000] mb-4"></i><h3 class="text-5xl font-bold counter" data-target="12">0</h3><p class="text-gray-400 mt-2">Awards</p></div>
+        <div class="counter-box"><i class="fas fa-users text-4xl text-[#d60000] mb-4"></i><h3 class="text-5xl font-bold counter" data-target="100">0</h3><p class="text-gray-400 mt-2">Clients</p></div>
+        <div class="counter-box"><i class="fas fa-chart-line text-4xl text-[#d60000] mb-4"></i><h3 class="text-5xl font-bold counter" data-target="1">0</h3><p class="text-gray-400 mt-2">Million+ Audience</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 9: TESTIMONIALS (Glass Carousel) ========== -->
+  <section class="py-28 px-6 bg-black">
+    <div class="container mx-auto text-center mb-12">
+        <h2 class="text-4xl md:text-5xl font-['Cormorant_Garamond']">Voices of Trust</h2>
+        <div class="w-16 h-[1px] bg-[#d60000] mx-auto my-4">
+        </div>
+    </div>
+    <div class="testimonial-carousel relative max-w-4xl mx-auto overflow-hidden">
+      <div class="flex transition-transform duration-700" id="testimonialTrackTeam">
+        <div class="w-full flex-shrink-0 px-4"><div class="glass-card p-8 rounded-2xl backdrop-blur-md bg-white/5"><i class="fas fa-star text-[#d60000] mb-4"></i><p class="text-lg italic">"The most dedicated and artistic team I've ever worked with. They breathe life into every script."</p><h4 class="text-[#d60000] mt-6">— Raj Chakraborty, Actor</h4></div></div>
+        <div class="w-full flex-shrink-0 px-4"><div class="glass-card p-8 rounded-2xl backdrop-blur-md bg-white/5"><i class="fas fa-star text-[#d60000] mb-4"></i><p class="text-lg italic">"সিতারা বাংলা's team turned our brand story into a cinematic masterpiece."</p><h4 class="text-[#d60000] mt-6">— Srijit Mukherji, Producer</h4></div></div>
+        <div class="w-full flex-shrink-0 px-4"><div class="glass-card p-8 rounded-2xl backdrop-blur-md bg-white/5"><i class="fas fa-star text-[#d60000] mb-4"></i><p class="text-lg italic">"Passion, precision, and pure magic – that's what this team delivers."</p><h4 class="text-[#d60000] mt-6">— Anindya Chatterjee, Musician</h4></div></div>
+      </div>
+      <button class="testimonial-prev-team absolute left-0 top-1/2 -translate-y-1/2 bg-black/50 p-2 rounded-full"><i class="fas fa-chevron-left"></i></button>
+      <button class="testimonial-next-team absolute right-0 top-1/2 -translate-y-1/2 bg-black/50 p-2 rounded-full"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 10: JOIN OUR CREATIVE JOURNEY (CTA) ========== -->
+  <section class="relative py-32 px-6 overflow-hidden bg-[url('images/banner.webp')] bg-cover bg-fixed">
+    <div class="absolute inset-0 bg-gradient-to-r from-black/80 to-black/60"></div>
+    <div class="relative container mx-auto text-center z-10">
+      <h2 class="text-5xl md:text-7xl font-['Cormorant_Garamond'] font-bold">Become Part Of <span class="text-[#d60000]">Our Next Story</span></h2>
+      <div class="flex flex-wrap gap-6 justify-center mt-10">
+        <a href="#" class="px-8 py-4 bg-[#d60000] hover:bg-[#8b0000] transition-all duration-500 font-semibold tracking-wide uppercase shadow-2xl">Join The Team</a>
+        <a href="index.html#contact" class="px-8 py-4 border border-white/40 hover:border-[#d60000] hover:bg-white/5 backdrop-blur-sm transition-all duration-300 uppercase font-semibold tracking-wide">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <!-- BACK TO TOP & THEME TOGGLE -->
+  <button id="backToTop" class="fixed bottom-8 right-8 bg-[#d60000] w-12 h-12 rounded-full shadow-2xl hidden justify-center items-center z-40 hover:bg-white hover:text-black transition-all"><i class="fas fa-arrow-up"></i></button>
+  <button id="themeToggle" class="fixed bottom-8 left-8 bg-black/50 backdrop-blur w-10 h-10 rounded-full flex justify-center items-center z-40 border border-white/20 hover:bg-white/20 transition"><i class="fas fa-sun text-yellow-300"></i></button>
+
+  <!-- Scripts: load navbar, footer, then global script, then team script -->
+  <script>
+    $(function() {
+      $.when(
+        $("#navbar-placeholder").load("navbar.html"),
+        $("#footer-placeholder").load("footer.html")
+      ).done(function() {
+        // Mark the Team link as active
+        $('.nav-link[href="team.html"]').addClass('active');
+        $('.mobile-link[href="team.html"]').addClass('active');
+
+        // Load global script first
+        var globalScript = document.createElement('script');
+        globalScript.src = 'js/script.js';
+        globalScript.onload = function() {
+          var teamScript = document.createElement('script');
+          teamScript.src = 'js/team.js';
+          document.body.appendChild(teamScript);
+        };
+        document.body.appendChild(globalScript);
+      });
+    });
+  </script>
+</body>
+</html>

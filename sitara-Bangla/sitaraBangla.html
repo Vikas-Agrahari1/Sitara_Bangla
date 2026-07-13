@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="সিতারা বাংলা – প্রিমিয়াম ওটিটি কন্টেন্ট হাব। সিনেমা, ওয়েব সিরিজ, টিভি সিরিয়াল, শর্ট ফিল্ম ও আরও অনেক কিছু।">
+  <title>সিতারা বাংলা | OTT Content Hub</title>
+
+  <!-- Preconnect & Fonts -->
+  <link href="assets/css/fonts.css" rel="stylesheet">
+
+  <!-- Tailwind + Font Awesome -->
+  <script src="assets/vendor/tailwindcss/tailwind.js"></script>
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+
+  <!-- jQuery, Lenis, GSAP -->
+  <script src="assets/vendor/jquery/jquery-3.7.0.min.js"></script>
+  <script src="assets/vendor/lenis/lenis.min.js"></script>
+  <script src="assets/vendor/gsap/gsap.min.js"></script>
+  <script src="assets/vendor/gsap/ScrollTrigger.min.js"></script>
+
+  <!-- Custom CSS & JS -->
+  <link rel="stylesheet" href="css/sitaraBangla.css">
+</head>
+<body class="bg-[#0f0f0f] text-white overflow-x-hidden">
+
+  <!-- Preloader -->
+  <div id="preloader" class="fixed inset-0 z-[200] bg-[#0f0f0f] flex items-center justify-center transition-opacity duration-700">
+    <div class="text-center">
+      <div class="cinema-loader mb-6 mx-auto w-16 h-16 border-4 border-[#d60000] border-t-transparent rounded-full"></div>
+      <p class="tracking-[0.3em] text-sm font-light">Loading OTT Experience</p>
+    </div>
+  </div>
+
+  <!-- Cursor Glow -->
+  <div id="cursor-glow" class="hidden lg:block fixed w-[400px] h-[400px] rounded-full bg-[#d60000] opacity-10 blur-[100px] pointer-events-none z-[999] transition-transform duration-0 ease-out"></div>
+
+  <!-- Film Grain & Vignette -->
+  <div class="fixed inset-0 pointer-events-none z-[100] opacity-30 mix-blend-overlay" style="background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIj48ZmlsdGVyIGlkPSJmIj48ZmVUdXJidWxlbmNlIHR5cGU9ImZyYWN0YWxOb2lzZSIgYmFzZUZyZXF1ZW5jeT0iLjUiIG51bU9jdGF2ZXM9IjMiLz48L2ZpbHRlcj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWx0ZXI9InVybCgjZikiLz48L3N2Zz4='); background-repeat: repeat; background-size: 300px;"></div>
+  <div class="fixed inset-0 pointer-events-none z-[101] bg-gradient-to-tr from-black/30 via-transparent to-black/40"></div>
+
+  <!-- Navbar Placeholder -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- ========== 1. FEATURED HERO SLIDER ========== -->
+  <section class="hero-slider-section relative w-full h-[30vh] md:h-[40vh] lg:h-[50vh] overflow-hidden mt-28">
+    <div class="slider-container relative w-full h-full">
+      <div class="slider-track relative w-full h-full">
+        <!-- Slides will be injected via JS -->
+      </div>
+      <button class="slider-prev absolute left-4 top-1/2 -translate-y-1/2 z-20 bg-black/50 backdrop-blur w-8 h-8 rounded-full text-white hover:bg-[#d60000] transition"><i class="fas fa-chevron-left"></i></button>
+      <button class="slider-next absolute right-4 top-1/2 -translate-y-1/2 z-20 bg-black/50 backdrop-blur w-8 h-8 rounded-full text-white hover:bg-[#d60000] transition"><i class="fas fa-chevron-right"></i></button>
+      <div class="slider-dots absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex gap-2"></div>
+    </div>
+  </section>
+
+  <!-- ========== 2. STICKY CATEGORY BAR ========== -->
+  <div class="sticky top-0 z-50 py-12 bg-black/60 backdrop-blur-xl border-b border-white/10">
+    <div class="container mx-auto px-6 overflow-x-auto flex flex-nowrap justify-start md:justify-center gap-2 md:gap-3">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="movie">Movies</button>
+      <button class="filter-btn" data-filter="serial">Serials</button>
+      <button class="filter-btn" data-filter="webseries">Web Series</button>
+      <button class="filter-btn" data-filter="shortfilm">Short Films</button>
+      <button class="filter-btn" data-filter="musicvideo">Music Videos</button>
+      <button class="filter-btn" data-filter="bts">BTS</button>
+      <button class="filter-btn" data-filter="interview">Interviews</button>
+      <button class="filter-btn" data-filter="upcoming">Coming Soon</button>
+    </div>
+  </div>
+
+  <!-- ========== 3. MAIN CONTENT GRID (Filterable) ========== -->
+  <div class="container mx-auto px-6 py-12">
+    <h2 class="text-2xl md:text-3xl font-['Cormorant_Garamond'] font-bold border-l-4 border-[#d60000] pl-4 mb-6">Browse Content</h2>
+    <div id="contentGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6"></div>
+    <div class="text-center mt-12 hidden" id="noResultsMsg">
+      <p class="text-gray-400">No content found in this category.</p>
+    </div>
+  </div>
+
+  <!-- ========== 4. CONTENT ROWS (Netflix style horizontal sliders) ========== -->
+  <div class="container mx-auto px-6 py-8 space-y-12">
+    <!-- Popular Now Row -->
+    <div class="row-section">
+      <h2 class="text-xl md:text-2xl font-['Cormorant_Garamond'] font-bold mb-4">🔥 Popular Now</h2>
+      <div class="horizontal-scroll flex overflow-x-auto gap-4 pb-4 scrollbar-hide" id="popularRow"></div>
+    </div>
+    <!-- Recently Added Row -->
+    <div class="row-section">
+      <h2 class="text-xl md:text-2xl font-['Cormorant_Garamond'] font-bold mb-4">🆕 Recently Added</h2>
+      <div class="horizontal-scroll flex overflow-x-auto gap-4 pb-4 scrollbar-hide" id="recentRow"></div>
+    </div>
+    <!-- Award Winners Row -->
+    <div class="row-section">
+      <h2 class="text-xl md:text-2xl font-['Cormorant_Garamond'] font-bold mb-4">🏆 Award Winners</h2>
+      <div class="horizontal-scroll flex overflow-x-auto gap-4 pb-4 scrollbar-hide" id="awardRow"></div>
+    </div>
+  </div>
+
+  <!-- ========== 5. COMING SOON SECTION ========== -->
+  <section class="py-16 px-6 bg-gradient-to-r from-black to-[#0a0a0a]">
+    <div class="container mx-auto">
+      <h2 class="text-3xl md:text-4xl font-['Cormorant_Garamond'] font-bold text-center mb-8">Coming Soon</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="comingSoonGrid"></div>
+    </div>
+  </section>
+
+  <!-- ========== 6. BEHIND THE SCENES SLIDER ========== -->
+  <section class="py-16 px-6 bg-black">
+    <div class="container mx-auto">
+      <h2 class="text-3xl md:text-4xl font-['Cormorant_Garamond'] font-bold text-center mb-8">Behind The Scenes</h2>
+      <div class="bts-slider relative">
+        <div class="flex overflow-x-auto gap-6 pb-4 scrollbar-hide" id="btsSlider"></div>
+        <button class="bts-prev absolute left-0 top-1/2 -translate-y-1/2 bg-black/60 backdrop-blur w-10 h-10 rounded-full hidden md:flex items-center justify-center hover:bg-[#d60000] transition"><i class="fas fa-chevron-left"></i></button>
+        <button class="bts-next absolute right-0 top-1/2 -translate-y-1/2 bg-black/60 backdrop-blur w-10 h-10 rounded-full hidden md:flex items-center justify-center hover:bg-[#d60000] transition"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 7. AWARDS & RECOGNITION ========== -->
+  <section class="py-16 px-6 bg-gradient-to-t from-black to-[#0a0a0a]">
+    <div class="container mx-auto">
+      <h2 class="text-3xl md:text-4xl font-['Cormorant_Garamond'] font-bold text-center mb-8">Awards & Recognition</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="glass-panel rounded-2xl p-6 text-center border border-white/10"><i class="fas fa-trophy text-5xl text-[#d60000] mb-3"></i><h3 class="font-bold text-xl">National Film Award</h3><p class="text-gray-400 text-sm">Best Regional Film 2024</p></div>
+        <div class="glass-panel rounded-2xl p-6 text-center border border-white/10"><i class="fas fa-award text-5xl text-[#d60000] mb-3"></i><h3 class="font-bold text-xl">Kolkata IFF</h3><p class="text-gray-400 text-sm">Popular Choice Award</p></div>
+        <div class="glass-panel rounded-2xl p-6 text-center border border-white/10"><i class="fas fa-star text-5xl text-[#d60000] mb-3"></i><h3 class="font-bold text-xl">OTT India Fest</h3><p class="text-gray-400 text-sm">Best Web Series Nominee</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 8. EXPLORE MORE CTA ========== -->
+  <section class="py-20 px-6">
+    <div class="container mx-auto text-center">
+      <div class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#d60000]/20 to-black/80 p-12 border border-white/10">
+        <div class="relative z-10">
+          <h2 class="text-4xl md:text-5xl font-['Cormorant_Garamond'] font-bold">Discover The World Of</h2>
+          <h2 class="text-4xl md:text-5xl font-['Cormorant_Garamond'] font-bold text-[#d60000] mb-4">Sitara Bangla</h2>
+          <button id="exploreAllBtn" class="mt-4 cta-filled px-8 py-3 text-sm">Explore All Productions <i class="fas fa-arrow-right ml-2"></i></button>
+        </div>
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_#d6000020,_transparent)]"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="fixed bottom-8 right-8 bg-[#d60000] w-12 h-12 rounded-full shadow-2xl hidden justify-center items-center z-40 hover:bg-white hover:text-black transition"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- Content Detail Modal -->
+  <div id="contentModal" class="fixed inset-0 bg-black/95 backdrop-blur-xl z-[300] hidden justify-center items-center transition-all duration-500 opacity-0">
+    <div class="relative w-full max-w-5xl mx-4 bg-[#0a0a0a] rounded-2xl overflow-hidden shadow-2xl border border-white/20 transform scale-95 transition-all duration-500">
+      <button id="closeModal" class="absolute top-4 right-4 text-white text-3xl z-10 hover:text-[#d60000]"><i class="fas fa-times-circle"></i></button>
+      <div class="grid md:grid-cols-2">
+        <div class="h-80 md:h-auto"><img id="modalPoster" src="" alt="Poster" class="w-full h-full object-cover"></div>
+        <div class="p-6 md:p-8">
+          <h2 id="modalTitle" class="text-2xl md:text-3xl font-['Cormorant_Garamond'] font-bold"></h2>
+          <div class="flex flex-wrap gap-3 text-sm text-gray-400 mt-2"><span id="modalGenre"></span><span id="modalYear"></span><span id="modalCategory"></span></div>
+          <p id="modalDesc" class="text-gray-300 mt-4 leading-relaxed"></p>
+          <button id="modalTrailerBtn" class="mt-6 bg-[#d60000] px-6 py-2 rounded-full text-sm font-semibold hover:bg-white hover:text-black transition">Watch Trailer <i class="fas fa-play ml-2"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Video Modal -->
+  <div id="videoModal" class="fixed inset-0 bg-black/90 backdrop-blur-2xl z-[350] hidden justify-center items-center transition-all duration-500">
+    <div class="relative w-full max-w-4xl mx-4">
+      <iframe id="trailerIframe" class="w-full aspect-video rounded-2xl shadow-2xl" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+      <button id="closeVideoModal" class="absolute -top-12 right-0 text-white text-3xl hover:text-[#d60000]"><i class="fas fa-times-circle"></i></button>
+    </div>
+  </div>
+
+  <script src="js/sitaraBangla.js"></script>
+  <script>
+  $(function() {
+    $.when(
+      $("#navbar-placeholder").load("navbar.html"),
+      $("#footer-placeholder").load("footer.html")
+    ).done(function() {
+      // Active link set करें
+      $('.nav-link[href="sitaraBangla.html"]').addClass('active');
+      $('.mobile-link[href="sitaraBangla.html"]').addClass('active');
+
+      // ⭐ Mobile menu toggle के लिए script.js load करें
+      var globalScript = document.createElement('script');
+      globalScript.src = 'js/script.js';  // यह path आपकी फ़ाइल के अनुसार सही करें
+      globalScript.onload = function() {
+        console.log("✅ script.js लोड हो गया – अब mobile menu काम करेगा!");
+        // अगर आपको sitaraBangla.js को भी इसी क्रम में load करना है तो यहाँ डालें
+        // var ottScript = document.createElement('script');
+        // ottScript.src = 'js/sitaraBangla.js';
+        // document.body.appendChild(ottScript);
+      };
+      document.body.appendChild(globalScript);
+      
+      console.log("✅ Navbar और Footer सफलतापूर्वक लोड हो गए!");
+    }).fail(function() {
+      console.error("❌ Navbar या Footer लोड करने में समस्या हुई। कृपया पथ (path) चेक करें।");
+    });
+  });
+</script>
+</body>
+</html>

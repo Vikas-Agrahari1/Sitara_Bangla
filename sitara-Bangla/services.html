@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Explore premium cinematic services by সিতারা বাংলা – film production, OTT originals, music videos, commercials and more.">
+  <title>সিতারা বাংলা | Services – Cinematic Production Studio</title>
+
+  <!-- Preconnect -->
+  <!-- Google Fonts -->
+  <link href="assets/css/fonts.css" rel="stylesheet">
+
+  <!-- Tailwind + Font Awesome -->
+  <script src="assets/vendor/tailwindcss/tailwind.js"></script>
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+
+  <!-- jQuery -->
+  <script src="assets/vendor/jquery/jquery-3.7.0.min.js"></script>
+
+  <!-- Global + Services CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/services.css">
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+
+  <!-- Preloader -->
+  <div id="preloader" class="fixed inset-0 z-[200] bg-[#0f0f0f] flex items-center justify-center transition-opacity duration-700">
+    <div class="text-center">
+      <div class="cinema-loader mb-6 mx-auto w-16 h-16 border-4 border-[#d60000] border-t-transparent rounded-full animate-spin"></div>
+      <p class="tracking-[0.3em] text-sm font-light">Loading Experience</p>
+    </div>
+  </div>
+
+  <!-- Cursor Glow -->
+  <div id="cursor-glow" class="hidden lg:block fixed w-[400px] h-[400px] rounded-full bg-[#d60000] opacity-10 blur-[100px] pointer-events-none z-[999] transition-transform duration-0 ease-out"></div>
+
+  <!-- Navbar placeholder -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- ========== SECTION 1: CINEMATIC HERO ========== -->
+  <section id="services-hero" class="relative w-full h-screen overflow-hidden">
+    <video autoplay loop muted playsinline class="absolute top-0 left-0 w-full h-full object-cover z-0">
+      <source src="assets/videos/mixkit-filming-a-scene-with-a-professional-camera-39870-large.mp4" type="video/mp4">
+    </video>
+    <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/85 z-10"></div>
+    <canvas id="particleCanvasServices" class="absolute inset-0 z-20 pointer-events-none"></canvas>
+
+    <div class="relative z-30 flex flex-col justify-center items-center text-center h-full px-6">
+      <div class="animate-fade-up">
+        <h1 class="text-5xl md:text-7xl lg:text-8xl font-['Cormorant_Garamond'] font-bold leading-[1.2]">
+          We Turn Ideas Into <span class="text-[#d60000]">Cinematic Experiences</span>
+        </h1>
+        <p class="text-base md:text-xl tracking-widest mt-6 max-w-2xl mx-auto font-light text-gray-200">From concept to screen, we craft stories that inspire, engage and leave lasting impressions.</p>
+        <div class="flex flex-wrap gap-6 justify-center mt-12">
+          <a href="#services-grid" class="group relative px-8 py-4 bg-[#d60000] hover:bg-[#8b0000] transition-all duration-500 font-semibold tracking-wide text-sm uppercase overflow-hidden shadow-2xl">
+            <span>Explore Services</span>
+            <span class="absolute inset-0 w-full h-full bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition duration-700"></span>
+          </a>
+          <a href="#inquiry" class="px-8 py-4 border border-white/40 hover:border-[#d60000] hover:bg-white/5 backdrop-blur-sm transition-all duration-300 uppercase text-sm font-semibold tracking-wide">Start Your Project</a>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-30 animate-bounce">
+      <i class="fas fa-chevron-down text-white/70 text-xl"></i>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 2: OUR EXPERTISE (Split Layout) ========== -->
+  <section class="py-28 px-6 bg-black">
+    <div class="container mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div class="reveal-left overflow-hidden rounded-2xl shadow-2xl">
+        <img src="images/bc1.webp" alt="Production set" class="w-full h-full object-cover transform hover:scale-105 transition duration-700" loading="lazy">
+      </div>
+      <div class="reveal-right space-y-6">
+        <span class="text-[#d60000] text-sm tracking-widest uppercase">Our Expertise</span>
+        <h2 class="text-4xl md:text-5xl font-['Cormorant_Garamond'] font-bold">Transforming Visions <br> Into Visual Poetry</h2>
+        <div class="w-16 h-0.5 bg-[#d60000]"></div>
+        <p class="text-gray-300 leading-relaxed">At সিতারা বাংলা, we don't just produce content – we craft immersive experiences. Our team blends technical excellence with artistic soul, ensuring every project resonates deeply with audiences. Whether it's a feature film, a music video, or a brand campaign, we approach each story with the same passion and precision.</p>
+        <p class="text-gray-400">We are storytellers first, filmmakers second. Every frame is an opportunity to evoke emotion, challenge perspectives, and create lasting memories.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 3: PREMIUM SERVICES GRID ========== -->
+  <section id="services-grid" class="py-28 px-6 bg-[#0f0f0f]">
+    <div class="container mx-auto">
+      <div class="text-center mb-16 reveal-fade">
+        <h2 class="text-4xl md:text-6xl font-['Cormorant_Garamond'] font-bold">What We Offer</h2>
+        <div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-5"></div>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- 8 service cards -->
+        <div class="service-card group p-6 rounded-2xl bg-white/5 backdrop-blur border border-white/10 text-center hover:border-[#d60000] transition-all duration-500"><i class="fas fa-film text-5xl text-[#d60000] mb-4 group-hover:scale-110 transition"></i><h3 class="text-2xl font-bold">Film Production</h3><p class="text-gray-400 mt-2 text-sm">Feature films, indie projects & OTT features</p></div>
+        <div class="service-card group p-6 rounded-2xl bg-white/5 backdrop-blur border border-white/10 text-center hover:border-[#d60000] transition-all duration-500"><i class="fas fa-tv text-5xl text-[#d60000] mb-4 group-hover:scale-110 transition"></i><h3 class="text-2xl font-bold">OTT Originals</h3><p class="text-gray-400 mt-2 text-sm">Exclusive content for streaming platforms</p></div>
+        <div class="service-card group p-6 rounded-2xl bg-white/5 backdrop-blur border border-white/10 text-center hover:border-[#d60000] transition-all duration-500"><i class="fas fa-video text-5xl text-[#d60000] mb-4 group-hover:scale-110 transition"></i><h3 class="text-2xl font-bold">Web Series</h3><p class="text-gray-400 mt-2 text-sm">Engaging episodic storytelling</p></div>
+        <div class="service-card group p-6 rounded-2xl bg-white/5 backdrop-blur border border-white/10 text-center hover:border-[#d60000] transition-all duration-500"><i class="fas fa-music text-5xl text-[#d60000] mb-4 group-hover:scale-110 transition"></i><h3 class="text-2xl font-bold">Music Videos</h3><p class="text-gray-400 mt-2 text-sm">Visual albums & narrative music films</p></div>
+        <div class="service-card group p-6 rounded-2xl bg-white/5 backdrop-blur border border-white/10 text-center hover:border-[#d60000] transition-all duration-500"><i class="fas fa-ad text-5xl text-[#d60000] mb-4 group-hover:scale-110 transition"></i><h3 class="text-2xl font-bold">Commercial Ads</h3><p class="text-gray-400 mt-2 text-sm">High-end brand storytelling</p></div>
+        <div class="service-card group p-6 rounded-2xl bg-white/5 backdrop-blur border border-white/10 text-center hover:border-[#d60000] transition-all duration-500"><i class="fas fa-globe text-5xl text-[#d60000] mb-4 group-hover:scale-110 transition"></i><h3 class="text-2xl font-bold">Documentaries</h3><p class="text-gray-400 mt-2 text-sm">Real stories, cinematic truth</p></div>
+        <div class="service-card group p-6 rounded-2xl bg-white/5 backdrop-blur border border-white/10 text-center hover:border-[#d60000] transition-all duration-500"><i class="fas fa-camera-retro text-5xl text-[#d60000] mb-4 group-hover:scale-110 transition"></i><h3 class="text-2xl font-bold">Photography</h3><p class="text-gray-400 mt-2 text-sm">Cinematic stills & campaigns</p></div>
+        <div class="service-card group p-6 rounded-2xl bg-white/5 backdrop-blur border border-white/10 text-center hover:border-[#d60000] transition-all duration-500"><i class="fas fa-pen-fancy text-5xl text-[#d60000] mb-4 group-hover:scale-110 transition"></i><h3 class="text-2xl font-bold">Creative Direction</h3><p class="text-gray-400 mt-2 text-sm">Concept to execution mastery</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 4: SERVICE SHOWCASE (Alternating) ========== -->
+  <section class="py-28 px-6 bg-black">
+    <div class="container mx-auto space-y-28">
+      <!-- Film Production -->
+      <div class="flex flex-col lg:flex-row gap-10 items-center reveal-left">
+        <div class="lg:w-1/2 overflow-hidden rounded-2xl"><img src="images/bc2.webp" class="w-full h-[350px] object-cover transition duration-700 hover:scale-105" alt="Film Production"></div>
+        <div class="lg:w-1/2 space-y-4"><h3 class="text-4xl font-['Cormorant_Garamond']">Film Production</h3><p class="text-gray-300">From script to screen, we produce feature films that captivate global audiences. Our team handles every aspect – development, casting, shooting, post‑production, and festival strategy.</p><ul class="space-y-2 text-gray-400"><li><i class="fas fa-check-circle text-[#d60000] mr-2"></i> Narrative & Indie Films</li><li><i class="fas fa-check-circle text-[#d60000] mr-2"></i> Full‑service production</li><li><i class="fas fa-check-circle text-[#d60000] mr-2"></i> Festival & distribution support</li></ul></div>
+      </div>
+      <!-- Music Videos (reverse) -->
+      <div class="flex flex-col lg:flex-row-reverse gap-10 items-center reveal-right">
+        <div class="lg:w-1/2 overflow-hidden rounded-2xl"><img src="images/display.webp" class="w-full h-[350px] object-cover transition duration-700 hover:scale-105" alt="Music Videos"></div>
+        <div class="lg:w-1/2 space-y-4"><h3 class="text-4xl font-['Cormorant_Garamond']">Music Videos</h3><p class="text-gray-300">Transform your sound into visual art. We create music videos that amplify artist identity, blending narrative and performance for maximum impact.</p><ul class="space-y-2 text-gray-400"><li><i class="fas fa-check-circle text-[#d60000] mr-2"></i> Narrative & Performance Styles</li><li><i class="fas fa-check-circle text-[#d60000] mr-2"></i> VFX & Cinematography</li><li><i class="fas fa-check-circle text-[#d60000] mr-2"></i> Promotional Strategy</li></ul></div>
+      </div>
+      <!-- OTT Content -->
+      <div class="flex flex-col lg:flex-row gap-10 items-center reveal-left">
+        <div class="lg:w-1/2 overflow-hidden rounded-2xl"><img src="images/mayabristi.webp" class="w-full h-[350px] object-cover transition duration-700 hover:scale-105" alt="OTT Content"></div>
+        <div class="lg:w-1/2 space-y-4"><h3 class="text-4xl font-['Cormorant_Garamond']">OTT Originals</h3><p class="text-gray-300">We develop and produce binge‑worthy series for major streaming platforms. From concept bibles to final delivery, we ensure your show stands out in a crowded market.</p><ul class="space-y-2 text-gray-400"><li><i class="fas fa-check-circle text-[#d60000] mr-2"></i> Web Series & Mini‑series</li><li><i class="fas fa-check-circle text-[#d60000] mr-2"></i> Platform Pitch Decks</li><li><i class="fas fa-check-circle text-[#d60000] mr-2"></i> End‑to‑End Production</li></ul></div>
+      </div>
+      <!-- Commercial Ads (reverse) -->
+      <div class="flex flex-col lg:flex-row-reverse gap-10 items-center reveal-right">
+        <div class="lg:w-1/2 overflow-hidden rounded-2xl"><img src="images/add.webp" class="w-full h-[350px] object-cover transition duration-700 hover:scale-105" alt="Commercial Ads"></div>
+        <div class="lg:w-1/2 space-y-4"><h3 class="text-4xl font-['Cormorant_Garamond']">Commercial Ads</h3><p class="text-gray-300">Elevate your brand with cinematic commercials. We blend storytelling with marketing goals, creating ads that resonate emotionally and drive results.</p><ul class="space-y-2 text-gray-400"><li><i class="fas fa-check-circle text-[#d60000] mr-2"></i> TVC & Digital Campaigns</li><li><i class="fas fa-check-circle text-[#d60000] mr-2"></i> Influencer Integration</li><li><i class="fas fa-check-circle text-[#d60000] mr-2"></i> High‑End VFX</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 5: OUR CREATIVE PROCESS (Timeline) ========== -->
+  <section class="py-28 px-6 bg-[#0f0f0f]">
+    <div class="container mx-auto text-center mb-12"><h2 class="text-5xl font-['Cormorant_Garamond']">Our Creative Process</h2><div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div></div>
+    <div class="process-timeline flex flex-col md:flex-row justify-between items-start md:items-center max-w-6xl mx-auto">
+      <div class="process-step text-center"><div class="step-circle">01</div><p class="mt-2 font-semibold">Discovery</p></div><div class="line-hidden md:block"></div>
+      <div class="process-step text-center"><div class="step-circle">02</div><p class="mt-2 font-semibold">Concept</p></div><div class="line-hidden md:block"></div>
+      <div class="process-step text-center"><div class="step-circle">03</div><p class="mt-2 font-semibold">Script</p></div><div class="line-hidden md:block"></div>
+      <div class="process-step text-center"><div class="step-circle">04</div><p class="mt-2 font-semibold">Planning</p></div><div class="line-hidden md:block"></div>
+      <div class="process-step text-center"><div class="step-circle">05</div><p class="mt-2 font-semibold">Filming</p></div><div class="line-hidden md:block"></div>
+      <div class="process-step text-center"><div class="step-circle">06</div><p class="mt-2 font-semibold">Editing</p></div><div class="line-hidden md:block"></div>
+      <div class="process-step text-center"><div class="step-circle">07</div><p class="mt-2 font-semibold">Delivery</p></div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 6: WHY CHOOSE SITARA BANGLA ========== -->
+  <section class="py-28 px-6 bg-black">
+    <div class="container mx-auto text-center mb-12"><h2 class="text-5xl font-['Cormorant_Garamond']">Why Choose Us</h2><div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div></div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="feature-card p-6 text-center bg-white/5 rounded-2xl backdrop-blur border border-white/10 hover:border-[#d60000] transition"><i class="fas fa-brain text-4xl text-[#d60000] mb-3"></i><h3 class="text-xl font-bold">Creative Storytelling</h3><p class="text-gray-400 text-sm">Emotion‑driven narratives</p></div>
+      <div class="feature-card p-6 text-center bg-white/5 rounded-2xl backdrop-blur border border-white/10 hover:border-[#d60000] transition"><i class="fas fa-users text-4xl text-[#d60000] mb-3"></i><h3 class="text-xl font-bold">Experienced Team</h3><p class="text-gray-400 text-sm">Industry veterans</p></div>
+      <div class="feature-card p-6 text-center bg-white/5 rounded-2xl backdrop-blur border border-white/10 hover:border-[#d60000] transition"><i class="fas fa-camera text-4xl text-[#d60000] mb-3"></i><h3 class="text-xl font-bold">High-End Equipment</h3><p class="text-gray-400 text-sm">RED, ARRI, Cinema Lenses</p></div>
+      <div class="feature-card p-6 text-center bg-white/5 rounded-2xl backdrop-blur border border-white/10 hover:border-[#d60000] transition"><i class="fas fa-clock text-4xl text-[#d60000] mb-3"></i><h3 class="text-xl font-bold">Fast Delivery</h3><p class="text-gray-400 text-sm">On‑time, every time</p></div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 7: RECENT PROJECTS SHOWCASE ========== -->
+  <section class="py-28 px-6 bg-[#0f0f0f]">
+    <div class="container mx-auto text-center mb-12"><h2 class="text-5xl font-['Cormorant_Garamond']">Recent Creations</h2><div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div></div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="project-card group relative overflow-hidden rounded-xl"><img src="images/maharani.webp" class="w-full h-80 object-cover transition duration-700 group-hover:scale-110"><div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div><div class="absolute bottom-6 left-6"><h3 class="text-2xl font-bold">মহারাণী</h3><p class="text-gray-300">2024 • Period Drama</p></div></div>
+      <div class="project-card group relative overflow-hidden rounded-xl"><img src="images/niltara.webp" class="w-full h-80 object-cover transition duration-700 group-hover:scale-110"><div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div><div class="absolute bottom-6 left-6"><h3 class="text-2xl font-bold">নীল তারা</h3><p class="text-gray-300">2023 • Fantasy Romance</p></div></div>
+      <div class="project-card group relative overflow-hidden rounded-xl"><img src="images/annantv.webp" class="w-full h-80 object-cover transition duration-700 group-hover:scale-110"><div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div><div class="absolute bottom-6 left-6"><h3 class="text-2xl font-bold">অনন্ত আঁধার</h3><p class="text-gray-300">2024 • Thriller</p></div></div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 8: CLIENTS & BRANDS (Slider) ========== -->
+  <section class="py-20 px-6 bg-black">
+    <div class="container mx-auto text-center mb-10"><h2 class="text-3xl md:text-4xl font-['Cormorant_Garamond']">Trusted By</h2><div class="w-16 h-[1px] bg-[#d60000] mx-auto mt-3"></div></div>
+    <div class="client-slider flex overflow-x-auto gap-12 justify-center items-center grayscale hover:grayscale-0 transition-all duration-500">
+      <i class="fab fa-netflix-wired text-5xl text-gray-500 hover:text-[#d60000] transition"></i>
+      <i class="fab fa-amazon text-5xl text-gray-500 hover:text-[#d60000] transition"></i>
+      <i class="fab fa-hbo text-5xl text-gray-500 hover:text-[#d60000] transition"></i>
+      <i class="fab fa-disney text-5xl text-gray-500 hover:text-[#d60000] transition"></i>
+      <i class="fab fa-apple text-5xl text-gray-500 hover:text-[#d60000] transition"></i>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 9: TESTIMONIALS (Carousel) ========== -->
+  <section class="py-28 px-6 bg-[#0f0f0f]">
+    <div class="container mx-auto text-center mb-12"><h2 class="text-5xl font-['Cormorant_Garamond']">Client Voices</h2><div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div></div>
+    <div class="testimonial-carousel-services relative max-w-4xl mx-auto overflow-hidden">
+      <div class="flex transition-transform duration-700" id="testimonialTrackServices">
+        <div class="w-full flex-shrink-0 px-4"><div class="glass-card p-8 rounded-2xl bg-white/5 backdrop-blur"><i class="fas fa-star text-[#d60000] mb-4"></i><p class="text-lg italic">"সিতারা বাংলা's team brought our brand story to life with breathtaking visuals and emotional depth."</p><h4 class="text-[#d60000] mt-6">— Star TV Network</h4></div></div>
+        <div class="w-full flex-shrink-0 px-4"><div class="glass-card p-8 rounded-2xl bg-white/5 backdrop-blur"><i class="fas fa-star text-[#d60000] mb-4"></i><p class="text-lg italic">"The most professional and creative partners we've worked with. Highly recommended!"</p><h4 class="text-[#d60000] mt-6">— Hoichoi OTT</h4></div></div>
+        <div class="w-full flex-shrink-0 px-4"><div class="glass-card p-8 rounded-2xl bg-white/5 backdrop-blur"><i class="fas fa-star text-[#d60000] mb-4"></i><p class="text-lg italic">"Their music video production took our song to the next level. Absolutely stunning."</p><h4 class="text-[#d60000] mt-6">— Saregama Music</h4></div></div>
+      </div>
+      <button class="testi-prev-services absolute left-0 top-1/2 -translate-y-1/2 bg-black/50 p-2 rounded-full"><i class="fas fa-chevron-left"></i></button>
+      <button class="testi-next-services absolute right-0 top-1/2 -translate-y-1/2 bg-black/50 p-2 rounded-full"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 10: FAQ ACCORDION ========== -->
+  <section class="py-28 px-6 bg-black">
+    <div class="container mx-auto max-w-3xl">
+      <div class="text-center mb-12"><h2 class="text-5xl font-['Cormorant_Garamond']">Common Questions</h2><div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div></div>
+      <div class="accordion space-y-4">
+        <div class="accordion-item border-b border-white/10"><button class="accordion-header w-full text-left py-4 text-lg font-semibold flex justify-between items-center">How does your production process work?<i class="fas fa-chevron-down transition"></i></button><div class="accordion-content hidden px-4 pb-4 text-gray-400">We follow a 7‑step process: Discovery → Concept → Script → Planning → Filming → Editing → Delivery. Every project gets a dedicated producer.</div></div>
+        <div class="accordion-item border-b border-white/10"><button class="accordion-header w-full text-left py-4 text-lg font-semibold flex justify-between items-center">How long does a typical project take?<i class="fas fa-chevron-down transition"></i></button><div class="accordion-content hidden px-4 pb-4 text-gray-400">Timelines vary – music videos (2‑4 weeks), commercials (3‑6 weeks), short films (2‑3 months), feature films (6‑12 months). We provide a custom schedule during consultation.</div></div>
+        <div class="accordion-item border-b border-white/10"><button class="accordion-header w-full text-left py-4 text-lg font-semibold flex justify-between items-center">Do you create content for OTT platforms?<i class="fas fa-chevron-down transition"></i></button><div class="accordion-content hidden px-4 pb-4 text-gray-400">Yes! We have produced multiple web series and OTT originals for leading platforms like Hoichoi, ZEE5, and Netflix.</div></div>
+        <div class="accordion-item border-b border-white/10"><button class="accordion-header w-full text-left py-4 text-lg font-semibold flex justify-between items-center">Can you handle a complete commercial campaign?<i class="fas fa-chevron-down transition"></i></button><div class="accordion-content hidden px-4 pb-4 text-gray-400">Absolutely. From concept to final cut, we manage TVC, digital, print, and social media assets – all under one roof.</div></div>
+        <div class="accordion-item border-b border-white/10"><button class="accordion-header w-full text-left py-4 text-lg font-semibold flex justify-between items-center">Do you offer post‑production only services?<i class="fas fa-chevron-down transition"></i></button><div class="accordion-content hidden px-4 pb-4 text-gray-400">Yes, we provide editing, color grading, VFX, sound design, and mixing as standalone services.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 11: PROJECT INQUIRY SECTION ========== -->
+  <section id="inquiry" class="py-28 px-6 bg-[#0f0f0f]">
+    <div class="container mx-auto max-w-4xl">
+      <div class="text-center mb-12"><h2 class="text-5xl font-['Cormorant_Garamond']">Let’s Talk About Your Vision</h2><div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div></div>
+      <form id="inquiryForm" class="space-y-6">
+        <div class="grid md:grid-cols-2 gap-6"><input type="text" placeholder="Your Name" class="bg-white/10 border border-white/20 p-4 rounded-lg focus:border-[#d60000] outline-none" required><input type="email" placeholder="Email Address" class="bg-white/10 border border-white/20 p-4 rounded-lg focus:border-[#d60000] outline-none" required></div>
+        <div class="grid md:grid-cols-2 gap-6"><input type="tel" placeholder="Phone Number" class="bg-white/10 border border-white/20 p-4 rounded-lg focus:border-[#d60000] outline-none"><select class="bg-white/10 border border-white/20 p-4 rounded-lg focus:border-[#d60000] outline-none"><option>Select Project Type</option><option>Film Production</option><option>OTT Series</option><option>Music Video</option><option>Commercial Ad</option><option>Documentary</option></select></div>
+        <select class="bg-white/10 border border-white/20 p-4 rounded-lg focus:border-[#d60000] outline-none"><option>Budget Range</option><option>Under ₹10 Lakhs</option><option>₹10-25 Lakhs</option><option>₹25-50 Lakhs</option><option>₹50 Lakhs+</option></select>
+        <textarea rows="5" placeholder="Tell us about your project..." class="bg-white/10 border border-white/20 p-4 rounded-lg focus:border-[#d60000] outline-none"></textarea>
+        <button type="submit" class="w-full md:w-auto px-8 py-3 bg-[#d60000] hover:bg-[#8b0000] rounded-lg font-semibold transition">Send Inquiry →</button>
+        <p id="formMessage" class="text-center text-green-500 hidden"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 12: CALL TO ACTION ========== -->
+  <section class="relative py-32 px-6 overflow-hidden bg-[url('images/banner.webp')] bg-cover bg-fixed">
+    <div class="absolute inset-0 bg-gradient-to-r from-black/80 to-black/60"></div>
+    <div class="relative container mx-auto text-center z-10">
+      <h2 class="text-5xl md:text-7xl font-['Cormorant_Garamond'] font-bold">Ready To Bring Your <span class="text-[#d60000]">Vision To Life?</span></h2>
+      <p class="text-xl text-gray-200 max-w-2xl mx-auto mt-5">Let's create something unforgettable together.</p>
+      <div class="flex flex-wrap gap-6 justify-center mt-10">
+        <a href="#inquiry" class="px-8 py-4 bg-[#d60000] hover:bg-[#8b0000] transition-all font-semibold tracking-wide uppercase shadow-2xl">Book A Consultation</a>
+        <a href="index.html#contact" class="px-8 py-4 border border-white/40 hover:border-[#d60000] hover:bg-white/5 backdrop-blur-sm transition-all uppercase font-semibold tracking-wide">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Back to Top & Theme Toggle -->
+  <button id="backToTop" class="fixed bottom-8 right-8 bg-[#d60000] w-12 h-12 rounded-full shadow-2xl hidden justify-center items-center z-40 hover:bg-white hover:text-black transition-all"><i class="fas fa-arrow-up"></i></button>
+  <button id="themeToggle" class="fixed bottom-8 left-8 bg-black/50 backdrop-blur w-10 h-10 rounded-full flex justify-center items-center z-40 border border-white/20 hover:bg-white/20 transition"><i class="fas fa-sun text-yellow-300"></i></button>
+
+  <script>
+    $(function() {
+      $.when(
+        $("#navbar-placeholder").load("navbar.html"),
+        $("#footer-placeholder").load("footer.html")
+      ).done(function() {
+        $('.nav-link[href="services.html"]').addClass('active');
+        $('.mobile-link[href="services.html"]').addClass('active');
+        var globalScript = document.createElement('script');
+        globalScript.src = 'js/script.js';
+        globalScript.onload = function() {
+          var servicesScript = document.createElement('script');
+          servicesScript.src = 'js/services.js';
+          document.body.appendChild(servicesScript);
+        };
+        document.body.appendChild(globalScript);
+      });
+    });
+  </script>
+</body>
+</html>

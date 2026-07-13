@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Explore the cinematic universe of সিতারা বাংলা – feature films, web series, OTT originals, music videos and more.">
+  <title>সিতারা বাংলা | Productions – Our Cinematic Universe</title>
+
+  <!-- Preconnect -->
+  <!-- Google Fonts -->
+  <link href="assets/css/fonts.css" rel="stylesheet">
+
+  <!-- Tailwind + Font Awesome -->
+  <script src="assets/vendor/tailwindcss/tailwind.js"></script>
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+
+  <!-- jQuery -->
+  <script src="assets/vendor/jquery/jquery-3.7.0.min.js"></script>
+
+  <!-- Global + Productions CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/productions.css">
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+
+  <!-- Preloader -->
+  <div id="preloader" class="fixed inset-0 z-[200] bg-[#0f0f0f] flex items-center justify-center transition-opacity duration-700">
+    <div class="text-center">
+      <div class="cinema-loader mb-6 mx-auto w-16 h-16 border-4 border-[#d60000] border-t-transparent rounded-full animate-spin"></div>
+      <p class="tracking-[0.3em] text-sm font-light">Loading Experience</p>
+    </div>
+  </div>
+
+  <!-- Cursor Glow -->
+  <div id="cursor-glow" class="hidden lg:block fixed w-[400px] h-[400px] rounded-full bg-[#d60000] opacity-10 blur-[100px] pointer-events-none z-[999] transition-transform duration-0 ease-out"></div>
+
+  <!-- Navbar placeholder -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- ========== SECTION 1: CINEMATIC HERO ========== -->
+  <section id="productions-hero" class="relative w-full h-screen overflow-hidden">
+    <video autoplay loop muted playsinline class="absolute top-0 left-0 w-full h-full object-cover z-0">
+      <source src="assets/videos/mixkit-filming-a-scene-with-a-professional-camera-39870-large.mp4" type="video/mp4">
+    </video>
+    <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/85 z-10"></div>
+    <canvas id="particleCanvasProd" class="absolute inset-0 z-20 pointer-events-none"></canvas>
+
+    <div class="relative z-30 flex flex-col justify-center items-center text-center h-full px-6">
+      <div class="animate-fade-up">
+        <h1 class="text-5xl md:text-7xl lg:text-8xl font-['Cormorant_Garamond'] font-bold leading-[1.2]">
+          Our Stories. <span class="text-[#d60000]">Our Legacy.</span>
+        </h1>
+        <p class="text-base md:text-xl tracking-widest mt-6 max-w-2xl mx-auto font-light text-gray-200">Every frame tells a story. Every production leaves a mark.</p>
+        <div class="mt-12">
+          <a href="#productions-grid" class="group relative px-8 py-4 bg-[#d60000] hover:bg-[#8b0000] transition-all duration-500 font-semibold tracking-wide text-sm uppercase overflow-hidden shadow-2xl inline-block">
+            <span>Explore Productions</span>
+            <span class="absolute inset-0 w-full h-full bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition duration-700"></span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-30 animate-bounce">
+      <i class="fas fa-chevron-down text-white/70 text-xl"></i>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 2: FEATURED MASTERPIECES (Alternating Layout) ========== -->
+  <section class="py-28 px-6 bg-black">
+    <div class="container mx-auto">
+      <div class="text-center mb-16 reveal-fade">
+        <h2 class="text-4xl md:text-6xl font-['Cormorant_Garamond'] font-bold">Featured Masterpieces</h2>
+        <div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-5"></div>
+      </div>
+      <div class="space-y-20">
+        <!-- Project 1: মহারাণী -->
+        <div class="featured-project flex flex-col lg:flex-row gap-8 items-center reveal-left">
+          <div class="lg:w-1/2 overflow-hidden rounded-2xl shadow-2xl group"><img src="images/maharani.webp" class="w-full h-[400px] object-cover transition duration-1000 group-hover:scale-110" alt="মহারাণী"></div>
+          <div class="lg:w-1/2 space-y-4"><span class="text-[#d60000] text-sm tracking-wider">2024 • Period Drama</span><h3 class="text-4xl font-['Cormorant_Garamond'] font-bold">মহারাণী</h3><p class="text-gray-300">The untold story of a queen who defied empires. A visual spectacle of power, love and rebellion.</p><div class="flex gap-4 pt-4"><button class="trailer-btn text-[#d60000] border border-[#d60000] px-6 py-2 rounded-full hover:bg-[#d60000] hover:text-white transition" data-video="https://www.youtube.com/embed/7J_9eCtnMlg?autoplay=1">Watch Trailer</button><button class="details-btn px-6 py-2 border border-white/30 rounded-full hover:border-[#d60000] transition" data-project="maharani">More Details</button></div></div>
+        </div>
+        <!-- Project 2: নীল তারা (reverse) -->
+        <div class="featured-project flex flex-col lg:flex-row-reverse gap-8 items-center reveal-right">
+          <div class="lg:w-1/2 overflow-hidden rounded-2xl shadow-2xl group"><img src="images/niltara.webp" class="w-full h-[400px] object-cover transition duration-1000 group-hover:scale-110" alt="নীল তারা"></div>
+          <div class="lg:w-1/2 space-y-4"><span class="text-[#d60000] text-sm tracking-wider">2023 • Romantic Fantasy</span><h3 class="text-4xl font-['Cormorant_Garamond'] font-bold">নীল তারা</h3><p class="text-gray-300">A mystical love story that transcends time and space. Where dreams meet destiny.</p><div class="flex gap-4 pt-4"><button class="trailer-btn text-[#d60000] border border-[#d60000] px-6 py-2 rounded-full hover:bg-[#d60000] hover:text-white transition" data-video="https://www.youtube.com/embed/6v2L2UGZJAM?autoplay=1">Watch Trailer</button><button class="details-btn px-6 py-2 border border-white/30 rounded-full hover:border-[#d60000] transition" data-project="neeltara">More Details</button></div></div>
+        </div>
+        <!-- Project 3: অনন্ত আঁধার -->
+        <div class="featured-project flex flex-col lg:flex-row gap-8 items-center reveal-left">
+          <div class="lg:w-1/2 overflow-hidden rounded-2xl shadow-2xl group"><img src="images/anubhut.webp" class="w-full h-[400px] object-cover transition duration-1000 group-hover:scale-110" alt="অনন্ত আঁধার"></div>
+          <div class="lg:w-1/2 space-y-4"><span class="text-[#d60000] text-sm tracking-wider">2024 • Psychological Thriller</span><h3 class="text-4xl font-['Cormorant_Garamond'] font-bold">অনন্ত আঁধার</h3><p class="text-gray-300">A mind-bending journey into the human psyche. Where light meets endless darkness.</p><div class="flex gap-4 pt-4"><button class="trailer-btn text-[#d60000] border border-[#d60000] px-6 py-2 rounded-full hover:bg-[#d60000] hover:text-white transition" data-video="https://www.youtube.com/embed/1V_xRb0x9aw?autoplay=1">Watch Trailer</button><button class="details-btn px-6 py-2 border border-white/30 rounded-full hover:border-[#d60000] transition" data-project="annantho">More Details</button></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 3: ALL PRODUCTIONS GRID (Filterable) ========== -->
+  <section id="productions-grid" class="py-28 px-6 bg-[#0f0f0f]">
+    <div class="container mx-auto">
+      <div class="text-center mb-12 reveal-fade">
+        <h2 class="text-4xl md:text-6xl font-['Cormorant_Garamond'] font-bold">All Productions</h2>
+        <div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-5"></div>
+      </div>
+      <!-- Filter Buttons -->
+      <div class="flex flex-wrap justify-center gap-4 mb-12">
+        <button class="filter-btn active px-6 py-2 rounded-full border border-[#d60000] text-[#d60000] hover:bg-[#d60000] hover:text-white transition" data-filter="all">All</button>
+        <button class="filter-btn px-6 py-2 rounded-full border border-white/30 hover:border-[#d60000] transition" data-filter="film">Films</button>
+        <button class="filter-btn px-6 py-2 rounded-full border border-white/30 hover:border-[#d60000] transition" data-filter="series">Web Series</button>
+        <button class="filter-btn px-6 py-2 rounded-full border border-white/30 hover:border-[#d60000] transition" data-filter="music">Music Videos</button>
+        <button class="filter-btn px-6 py-2 rounded-full border border-white/30 hover:border-[#d60000] transition" data-filter="doc">Documentaries</button>
+        <button class="filter-btn px-6 py-2 rounded-full border border-white/30 hover:border-[#d60000] transition" data-filter="commercial">Commercials</button>
+      </div>
+      <!-- Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8" id="projectsGrid">
+        <!-- Projects will be dynamically loaded from JS (or static, we put static for demo) -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 4: PRODUCTION DETAILS MODAL (hidden) ========== -->
+  <div id="projectModal" class="fixed inset-0 z-[200] hidden items-center justify-center bg-black/90 backdrop-blur-lg transition-all duration-500">
+    <div class="relative w-full max-w-5xl mx-4 bg-black/80 rounded-2xl overflow-hidden max-h-[90vh] overflow-y-auto custom-scroll">
+      <button id="closeModalBtn" class="absolute top-4 right-4 text-white text-3xl z-10 hover:text-[#d60000]"><i class="fas fa-times-circle"></i></button>
+      <div id="modalContent" class="p-6 md:p-8"></div>
+    </div>
+  </div>
+
+  <!-- ========== SECTION 5: LATEST RELEASES (Horizontal Slider) ========== -->
+  <section class="py-28 px-6 bg-black">
+    <div class="container mx-auto">
+      <div class="text-center mb-12 reveal-fade">
+        <h2 class="text-4xl md:text-6xl font-['Cormorant_Garamond'] font-bold">Latest Releases</h2>
+        <div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-5"></div>
+      </div>
+      <div class="relative">
+        <div class="latest-slider flex overflow-x-auto scrollbar-hide snap-x snap-mandatory gap-6 pb-4" id="latestSlider">
+          <!-- slides injected via JS -->
+        </div>
+        <button class="slider-prev absolute left-0 top-1/2 -translate-y-1/2 bg-black/60 p-3 rounded-full"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-next absolute right-0 top-1/2 -translate-y-1/2 bg-black/60 p-3 rounded-full"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 6: AWARDS & RECOGNITION ========== -->
+  <section class="py-28 px-6 bg-gradient-to-b from-[#0a0a0a] to-black">
+    <div class="container mx-auto text-center">
+      <h2 class="text-4xl md:text-6xl font-['Cormorant_Garamond'] font-bold mb-12">Awards & Recognition</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="award-card p-6 rounded-2xl bg-white/5 backdrop-blur border border-white/10"><i class="fas fa-trophy text-5xl text-[#d60000] mb-4"></i><h3 class="text-3xl font-bold counter-award" data-target="12">0</h3><p class="text-gray-400">National & International Awards</p></div>
+        <div class="award-card p-6 rounded-2xl bg-white/5 backdrop-blur border border-white/10"><i class="fas fa-film text-5xl text-[#d60000] mb-4"></i><h3 class="text-3xl font-bold counter-award" data-target="25">0</h3><p class="text-gray-400">Film Festival Selections</p></div>
+        <div class="award-card p-6 rounded-2xl bg-white/5 backdrop-blur border border-white/10"><i class="fas fa-star text-5xl text-[#d60000] mb-4"></i><h3 class="text-3xl font-bold counter-award" data-target="8">0</h3><p class="text-gray-400">Audience Choice Awards</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 7: BEHIND THE SCENES GALLERY ========== -->
+  <section class="py-28 px-6 bg-[#0f0f0f]">
+    <div class="container mx-auto text-center mb-12">
+      <h2 class="text-5xl font-['Cormorant_Garamond']">Behind The Scenes</h2>
+      <div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div>
+    </div>
+    <div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6 max-w-7xl mx-auto">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700 cursor-pointer bts-img" src="images/bc1.webp" alt="BTS" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700 cursor-pointer bts-img" src="images/bc2.webp" alt="BTS" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700 cursor-pointer bts-img" src="images/bc3.webp" alt="BTS" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700 cursor-pointer bts-img" src="images/display.webp" alt="BTS" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700 cursor-pointer bts-img" src="images/annanth.webp" alt="BTS" loading="lazy">
+      <img class="rounded-2xl w-full hover:scale-[1.02] transition duration-700 cursor-pointer bts-img" src="images/anubhut.webp" alt="BTS" loading="lazy">
+    </div>
+  </section>
+
+  <!-- ========== SECTION 8: TRAILER SHOWCASE (Video Modal) ========== -->
+  <div id="trailerModal" class="fixed inset-0 z-[250] hidden items-center justify-center bg-black/95 backdrop-blur-lg">
+    <div class="relative w-full max-w-4xl mx-4"><iframe id="trailerIframe" class="w-full aspect-video" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><button id="closeTrailerModal" class="absolute -top-12 right-0 text-white text-3xl"><i class="fas fa-times-circle"></i></button></div>
+  </div>
+
+  <!-- ========== SECTION 9: PRODUCTION JOURNEY (Timeline) ========== -->
+  <section class="py-28 px-6 bg-black">
+    <div class="container mx-auto text-center mb-12"><h2 class="text-5xl font-['Cormorant_Garamond']">Production Journey</h2><div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div></div>
+    <div class="journey-timeline flex flex-col md:flex-row justify-between items-start md:items-center max-w-5xl mx-auto">
+      <div class="journey-step text-center"><div class="step-num">01</div><div class="step-name">Concept</div></div>
+      <div class="line hidden md:block"></div>
+      <div class="journey-step text-center"><div class="step-num">02</div><div class="step-name">Writing</div></div>
+      <div class="line hidden md:block"></div>
+      <div class="journey-step text-center"><div class="step-num">03</div><div class="step-name">Pre-Production</div></div>
+      <div class="line hidden md:block"></div>
+      <div class="journey-step text-center"><div class="step-num">04</div><div class="step-name">Shooting</div></div>
+      <div class="line hidden md:block"></div>
+      <div class="journey-step text-center"><div class="step-num">05</div><div class="step-name">Editing</div></div>
+      <div class="line hidden md:block"></div>
+      <div class="journey-step text-center"><div class="step-num">06</div><div class="step-name">Release</div></div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 10: CLIENTS & PARTNERS ========== -->
+  <section class="py-28 px-6 bg-[#0f0f0f]">
+    <div class="container mx-auto text-center mb-12"><h2 class="text-4xl font-['Cormorant_Garamond']">Our Partners</h2><div class="w-20 h-[2px] bg-[#d60000] mx-auto mt-4"></div></div>
+    <div class="flex flex-wrap justify-center gap-12 items-center grayscale hover:grayscale-0 transition duration-500">
+      <i class="fab fa-netflix-wired text-6xl text-gray-500 hover:text-[#d60000] transition"></i>
+      <i class="fab fa-amazon text-6xl text-gray-500 hover:text-[#d60000] transition"></i>
+      <i class="fab fa-hbo text-6xl text-gray-500 hover:text-[#d60000] transition"></i>
+      <i class="fab fa-disney text-6xl text-gray-500 hover:text-[#d60000] transition"></i>
+      <i class="fab fa-vimeo-v text-6xl text-gray-500 hover:text-[#d60000] transition"></i>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 11: CALL TO ACTION ========== -->
+  <section class="relative py-32 px-6 overflow-hidden bg-[url('images/banner.webp')] bg-cover bg-fixed">
+    <div class="absolute inset-0 bg-gradient-to-r from-black/80 to-black/60"></div>
+    <div class="relative container mx-auto text-center z-10">
+      <h2 class="text-5xl md:text-7xl font-['Cormorant_Garamond'] font-bold">Ready To Create The <span class="text-[#d60000]">Next Masterpiece?</span></h2>
+      <div class="flex flex-wrap gap-6 justify-center mt-10">
+        <a href="#" class="px-8 py-4 bg-[#d60000] hover:bg-[#8b0000] transition-all font-semibold tracking-wide uppercase shadow-2xl">Start A Project</a>
+        <a href="index.html#contact" class="px-8 py-4 border border-white/40 hover:border-[#d60000] hover:bg-white/5 backdrop-blur-sm transition-all uppercase font-semibold tracking-wide">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Back to Top & Theme Toggle -->
+  <button id="backToTop" class="fixed bottom-8 right-8 bg-[#d60000] w-12 h-12 rounded-full shadow-2xl hidden justify-center items-center z-40 hover:bg-white hover:text-black transition-all"><i class="fas fa-arrow-up"></i></button>
+  <button id="themeToggle" class="fixed bottom-8 left-8 bg-black/50 backdrop-blur w-10 h-10 rounded-full flex justify-center items-center z-40 border border-white/20 hover:bg-white/20 transition"><i class="fas fa-sun text-yellow-300"></i></button>
+
+  <script>
+    $(function() {
+      $.when(
+        $("#navbar-placeholder").load("navbar.html"),
+        $("#footer-placeholder").load("footer.html")
+      ).done(function() {
+        $('.nav-link[href="productions.html"]').addClass('active');
+        $('.mobile-link[href="productions.html"]').addClass('active');
+        var globalScript = document.createElement('script');
+        globalScript.src = 'js/script.js';
+        globalScript.onload = function() {
+          var prodScript = document.createElement('script');
+          prodScript.src = 'js/productions.js';
+          document.body.appendChild(prodScript);
+        };
+        document.body.appendChild(globalScript);
+      });
+    });
+  </script>
+</body>
+</html>

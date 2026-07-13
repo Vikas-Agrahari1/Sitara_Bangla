@@ -1,0 +1,105 @@
+/* ========== GALLERY PAGE SPECIFIC STYLES ========== */
+
+/* Filter Buttons */
+.filter-btn {
+  padding: 0.5rem 1.5rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: transparent;
+  color: #ccc;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+.filter-btn:hover, .filter-btn.active {
+  background: #d60000;
+  border-color: #d60000;
+  color: white;
+}
+
+/* Masonry Grid */
+.gallery-masonry {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.grid-item {
+  width: calc(33.333% - 1rem);
+  margin-bottom: 1.5rem;
+}
+@media (max-width: 1024px) {
+  .grid-item { width: calc(50% - 0.75rem); }
+}
+@media (max-width: 640px) {
+  .grid-item { width: 100%; }
+}
+.grid-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  transition: transform 0.5s ease, filter 0.5s ease;
+  cursor: pointer;
+}
+.grid-item img:hover {
+  transform: scale(1.02);
+  filter: brightness(1.1);
+}
+
+/* Gallery Overlay (image caption) */
+.grid-item .caption {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  background: rgba(0,0,0,0.7);
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  backdrop-filter: blur(4px);
+}
+
+/* Collection Cards */
+.collection-card .view-collection {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s;
+}
+.collection-card:hover .view-collection {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Video Cards */
+.video-card {
+  transition: transform 0.3s;
+}
+.video-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Award Cards */
+.award-card {
+  transition: all 0.4s;
+}
+.award-card:hover {
+  transform: translateY(-5px);
+  border-color: #d60000;
+  box-shadow: 0 10px 30px rgba(214,0,0,0.2);
+}
+
+/* Instagram Feed */
+.insta-card {
+  cursor: pointer;
+  overflow: hidden;
+}
+
+/* Lightbox Navigation */
+#lightbox button {
+  transition: 0.3s;
+}
+#lightbox button:hover {
+  background: #d60000;
+}
+
+/* Scroll Reveal */
+.reveal-fade, .reveal-left, .reveal-right {
+  transition-delay: 0.1s;
+}

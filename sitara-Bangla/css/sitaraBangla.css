@@ -1,0 +1,140 @@
+/* sitaraBangla.css – Premium OTT Content Hub */
+
+body {
+  background-color: #0f0f0f;
+  font-family: 'Inter', sans-serif;
+  color: #f5f5f5;
+}
+
+/* Hide scrollbar for horizontal sliders */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Glass Panel */
+.glass-panel {
+  background: rgba(20, 20, 30, 0.5);
+  backdrop-filter: blur(12px);
+  transition: all 0.3s ease;
+}
+.glass-panel:hover {
+  background: rgba(30, 30, 40, 0.6);
+  box-shadow: 0 0 20px rgba(214, 0, 0, 0.2);
+}
+
+/* Content Cards (Grid & Horizontal) */
+.content-card {
+  transition: transform 0.3s ease, box-shadow 0.3s;
+  background: #141414;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+}
+.content-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px -5px rgba(214, 0, 0, 0.4);
+}
+.content-card img {
+  transition: transform 0.5s;
+}
+.content-card:hover img {
+  transform: scale(1.02);
+}
+.card-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(214, 0, 0, 0.9);
+  backdrop-filter: blur(4px);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  z-index: 2;
+}
+
+/* Hero Slider */
+.slider-track {
+  display: flex;
+  transition: transform 0.5s ease;
+  height: 100%;
+}
+.slide {
+  min-width: 100%;
+  height: 100%;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+.slide::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.3) 100%);
+}
+.slide-content {
+  position: absolute;
+  bottom: 20%;
+  left: 5%;
+  max-width: 50%;
+}
+@media (max-width: 768px) {
+  .slide-content { max-width: 80%; bottom: 15%; }
+  .slide-content h2 { font-size: 1.5rem; }
+}
+
+/* Filter Buttons */
+.filter-btn {
+  padding: 8px 20px;
+  border-radius: 40px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.3s;
+  background: transparent;
+  border: 1px solid rgba(255, 0, 0, 0.2);
+  color: #ccc;
+  white-space: nowrap;
+}
+.filter-btn.active {
+  background: #d60000;
+  border-color: #d60000;
+  color: white;
+  box-shadow: 0 0 15px rgba(214,0,0,0.4);
+}
+.filter-btn:not(.active):hover {
+  border-color: #d60000;
+  color: #d60000;
+}
+
+/* CTA Buttons */
+.cta-filled {
+  display: inline-block;
+  background: #d60000;
+  color: white;
+  border-radius: 40px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+.cta-filled:hover {
+  background: #8b0000;
+  transform: scale(1.02);
+  box-shadow: 0 0 20px rgba(214,0,0,0.4);
+}
+
+/* Preloader */
+.cinema-loader {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: #111; }
+::-webkit-scrollbar-thumb { background: #d60000; border-radius: 5px; }
